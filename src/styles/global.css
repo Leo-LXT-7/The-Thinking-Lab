@@ -9,7 +9,7 @@
   --paper-3: #ece3d1;
   --ink: #23201b;
   --ink-2: #5e564a;
-  --ink-3: #8d8474;
+  --ink-3: #6f6759;
   --red: #9a3b26;
   --red-soft: #b96a54;
   --red-deep: #7e2e1d;
@@ -150,8 +150,9 @@ button {
   opacity: 0.55;
 }
 
+/* Used only on the dark closing band; needs 4.5:1 against --ink. */
 .eyebrow-light {
-  color: var(--red-soft);
+  color: #c87a62;
 }
 
 .eyebrow-light::before {
@@ -2703,14 +2704,6 @@ button {
   .resource-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  /* Tablet and phone: keep feedback reachable without covering copy. */
-  .resources-page ~ .feedback-fab {
-    position: static;
-    display: flex;
-    width: max-content;
-    margin: 2px auto 26px;
-  }
 }
 
 @media (max-width: 640px) {
@@ -2848,5 +2841,17 @@ button {
 
   .wisdom-person-image img {
     transition: none;
+  }
+}
+
+/* Tablet and phone: park the feedback entry above the footer instead of
+   floating it, so it never sits on top of body copy. Above 1000px the content
+   column clears the corner and the pill can float. */
+@media (max-width: 1000px) {
+  .feedback-fab {
+    position: static;
+    display: flex;
+    width: max-content;
+    margin: 44px auto 10px;
   }
 }

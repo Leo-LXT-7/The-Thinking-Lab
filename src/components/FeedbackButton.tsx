@@ -179,7 +179,7 @@ export default function FeedbackButton() {
         aria-haspopup="dialog"
       >
         <span className="feedback-fab-dot" aria-hidden="true" />
-        Feedback
+        <span className="feedback-fab-label">Feedback</span>
       </button>
 
       {open && (

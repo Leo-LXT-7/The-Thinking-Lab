@@ -1,5 +1,15 @@
 /* Reader chrome additions layered on top of the original scoped book styles. */
 
+/* The generated book sheet ships --ink-3 at 3.4:1 on paper and 8A8071 at
+   night. Raise it here rather than editing the generated file. */
+.reader-scope {
+  --ink-3: #6f6759;
+}
+
+.reader-scope.night {
+  --ink-3: #b3a996;
+}
+
 .reader-scope {
   min-height: 100vh;
   box-sizing: border-box;
@@ -55,7 +65,7 @@
   padding: 0 22px 10px;
   color: var(--ink-3);
   font-family: var(--sans);
-  font-size: 9px;
+  font-size: 10.5px;
   font-weight: 500;
   letter-spacing: 0.24em;
   text-transform: uppercase;
@@ -72,7 +82,7 @@
   padding: 5px 0;
   color: var(--ink-3);
   font-family: var(--sans);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.005em;
   line-height: 1.45;
   text-decoration: none;
