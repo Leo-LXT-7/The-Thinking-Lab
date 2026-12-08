@@ -1357,7 +1357,7 @@ button {
 }
 
 .part-item summary:hover {
-  background: color-mix(in srgb, var(--red) 4%, transparent);
+  background: var(--paper-2);
 }
 
 .pi-no {
@@ -1558,10 +1558,21 @@ button {
 
 @media (max-width: 1000px) {
   .home-hero,
-  .feature-layout,
-  .library-feature,
-  .book-hero {
+  .feature-layout {
     grid-template-columns: 1fr;
+  }
+
+  /* Tablets keep the cover beside the copy instead of stacking it above an
+     empty half-width column. */
+  .library-feature {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .book-hero {
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
   }
 
   .home-hero {
@@ -1570,7 +1581,7 @@ button {
   }
 
   .home-hero-visual {
-    justify-content: flex-start;
+    justify-content: center;
   }
 
   .hero-plate {
@@ -1583,15 +1594,16 @@ button {
 
   .feature-visual {
     max-width: 290px;
+    margin-inline: auto;
   }
 
   .library-feature-cover {
-    max-width: 300px;
+    max-width: none;
   }
 
   .book-hero-cover {
     justify-self: start;
-    max-width: 320px;
+    max-width: none;
     order: -1;
   }
 
@@ -1697,6 +1709,18 @@ button {
 
   .home-hero .display-xl {
     margin-bottom: 22px;
+  }
+
+  .library-feature,
+  .book-hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .library-feature-cover,
+  .book-hero-cover {
+    max-width: 260px;
+    justify-self: center;
   }
 
   .actions {
@@ -2522,8 +2546,8 @@ button {
 }
 
 .wisdom-person:hover {
-  border-bottom-color: var(--rule);
-  transform: translateY(-3px);
+  border-bottom-color: var(--ink-3);
+  transform: translateY(-2px);
 }
 
 .wisdom-person.is-active {
