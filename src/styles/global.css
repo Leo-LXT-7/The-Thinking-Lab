@@ -1155,7 +1155,7 @@ button {
 }
 
 .breadcrumb span[aria-hidden] {
-  color: var(--rule);
+  color: var(--ink-3);
 }
 
 .book-hero {
@@ -1169,6 +1169,7 @@ button {
 
 .book-hero .display-lg {
   margin-bottom: 12px;
+  text-wrap: balance;
 }
 
 .book-sub {
@@ -2581,7 +2582,7 @@ button {
 
 .wisdom-reader {
   width: 100%;
-  max-width: 1080px;
+  max-width: var(--max);
   margin-inline: auto;
   padding: 0 var(--pad);
 }
