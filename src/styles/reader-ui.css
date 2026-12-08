@@ -1,0 +1,125 @@
+/* Reader chrome additions layered on top of the original scoped book styles. */
+
+.reader-scope {
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.reader-scope .reader-progress {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 60;
+  height: 2px;
+  pointer-events: none;
+}
+
+.reader-scope .reader-progress span {
+  display: block;
+  height: 100%;
+  background: var(--red);
+  transition: width 0.12s linear;
+}
+
+.reader-scope .brand a {
+  text-decoration: none;
+}
+
+.reader-scope .brand .lab {
+  color: var(--ink-2);
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: color 0.18s;
+}
+
+.reader-scope .brand .lab:hover {
+  color: var(--red);
+}
+
+.reader-scope .brand .book {
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: 0.035em;
+  text-decoration: none;
+  transition: color 0.18s;
+}
+
+.reader-scope .brand .book:hover {
+  color: var(--red);
+}
+
+.reader-scope .side-label {
+  padding: 0 22px 10px;
+  color: var(--ink-3);
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.reader-scope .np-ch {
+  margin: 2px 18px 10px 84px;
+  padding-left: 12px;
+  border-left: 1px solid var(--rule-soft);
+}
+
+.reader-scope .np-ch a {
+  display: block;
+  padding: 5px 0;
+  color: var(--ink-3);
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.005em;
+  line-height: 1.45;
+  text-decoration: none;
+  transition: color 0.18s;
+}
+
+.reader-scope .np-ch a:first-child {
+  padding-top: 0;
+}
+
+.reader-scope .np-ch a:last-child {
+  padding-bottom: 2px;
+}
+
+.reader-scope .np-ch a:hover {
+  color: var(--red);
+}
+
+.reader-scope [id] {
+  scroll-margin-top: 76px;
+}
+
+@media (max-width: 560px) {
+  .reader-scope .brand .lab,
+  .reader-scope .brand .sep {
+    display: none;
+  }
+
+  .reader-scope .brand .book {
+    display: inline;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .reader-scope .side-label {
+    padding-top: 4px;
+  }
+
+  .reader-scope .side {
+    visibility: hidden;
+    transition:
+      transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+      visibility 0.35s;
+  }
+
+  .reader-scope.drawer .side {
+    visibility: visible;
+  }
+}

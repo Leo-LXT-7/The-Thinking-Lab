@@ -1,0 +1,546 @@
+{
+  "slug": "the-mind-of-steve-jobs",
+  "title": "The Mind of Steve Jobs",
+  "subtitle": "A Study of the Mindset, Principles, and Philosophy",
+  "description": "A study of the mindset, principles, and philosophy of Steve Jobs — eighteen mindsets in five parts.",
+  "series": "The Thinking Lab Library",
+  "volume": "Volume Two",
+  "coverImage": "/book-assets/the-mind-of-steve-jobs/cover.jpg",
+  "coverAlt": "Steve Jobs, portrait",
+  "wordCount": 20104,
+  "chapterCount": 18,
+  "sectionCount": 90,
+  "readingMinutes": 89,
+  "openingCount": 7,
+  "closingCount": 5,
+  "parts": [
+    {
+      "id": "p1",
+      "number": "Part I",
+      "title": "Seeing the World Differently",
+      "subtitle": "Curiosity · Intuition · Independent Thinking",
+      "tagline": "Perception precedes creation.",
+      "image": "/book-assets/the-mind-of-steve-jobs/part-1.jpg",
+      "imagePosition": "50% 50%",
+      "wordCount": 4142,
+      "chapters": [
+        {
+          "id": "p1c1",
+          "title": "Connecting the Dots",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: The Calligraphy Class"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p1c2",
+          "title": "Follow Your Curiosity",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: Learning Without a Requirement"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p1c3",
+          "title": "Trust Your Intuition",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: Learning to Trust a Different Way of Thinking"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "number": "Part II",
+      "title": "The Power of Focus",
+      "subtitle": "Focus · Simplicity · Saying No",
+      "tagline": "Choosing is creating.",
+      "image": "/book-assets/the-mind-of-steve-jobs/part-2.jpg",
+      "imagePosition": "50% 50%",
+      "wordCount": 2965,
+      "chapters": [
+        {
+          "id": "p2c1",
+          "title": "The Discipline of Focus",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: The Return to Apple"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p2c2",
+          "title": "The Art of Saying No",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: A Thousand Things to Say No To"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p2c3",
+          "title": "Simplicity is the Ultimate Sophistication",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: Making Technology Disappear"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "number": "Part III",
+      "title": "The Art of Creating",
+      "subtitle": "Design · Craftsmanship · Taste · Integration",
+      "tagline": "The whole, not the parts.",
+      "image": "/book-assets/the-mind-of-steve-jobs/part-3.jpg",
+      "imagePosition": "50% 50%",
+      "wordCount": 3852,
+      "chapters": [
+        {
+          "id": "p3c1",
+          "title": "Design is How it Works",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: The Macintosh and the Human Experience"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p3c2",
+          "title": "Obsess Over the Details",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: The Inside of the Macintosh"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p3c3",
+          "title": "Taste is a Form of Intelligence",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: Learning from the Best"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p3c4",
+          "title": "The Whole Widget",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: Apple's Integrated Approach"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "number": "Part IV",
+      "title": "Building the Impossible",
+      "subtitle": "Vision · Standards · Leadership · Reinvention",
+      "tagline": "Impossible is a position, not a fact.",
+      "image": "/book-assets/the-mind-of-steve-jobs/part-4.jpg",
+      "imagePosition": "50% 50%",
+      "wordCount": 3762,
+      "chapters": [
+        {
+          "id": "p4c1",
+          "title": "Reality is Not a Boundary",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: Pixar and the Impossible Film"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p4c2",
+          "title": "The Pursuit of Greatness",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: Ten Seconds That Mattered"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p4c3",
+          "title": "Reality Distortion and the Power of Belief",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: The Macintosh Boot-Time Challenge"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p4c4",
+          "title": "Reinvent Yourself",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: Losing Apple, Finding Another Beginning"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "number": "Part V",
+      "title": "The Philosophy of Life",
+      "subtitle": "Love · Death · Courage · Purpose",
+      "tagline": "Live deliberately.",
+      "image": "/book-assets/the-mind-of-steve-jobs/part-5.jpg",
+      "imagePosition": "50% 50%",
+      "wordCount": 3918,
+      "chapters": [
+        {
+          "id": "p5c1",
+          "title": "Love What You Do",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: Losing Apple, Finding His Passion Again"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p5c2",
+          "title": "Death as a Decision-Making Tool",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: Facing His Own Mortality"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p5c3",
+          "title": "Have the Courage to Follow Your Heart",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: Choosing an Unconventional Path"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        },
+        {
+          "id": "p5c4",
+          "title": "Stay Hungry, Stay Foolish",
+          "sections": [
+            {
+              "no": "1",
+              "title": "The Core Idea"
+            },
+            {
+              "no": "2",
+              "title": "The Story Behind It: The Whole Earth Catalog"
+            },
+            {
+              "no": "3",
+              "title": "How He Thought"
+            },
+            {
+              "no": "4",
+              "title": "The Deeper Lesson"
+            },
+            {
+              "no": "5",
+              "title": "Applying the Mindset"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

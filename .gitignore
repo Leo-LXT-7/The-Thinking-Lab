@@ -1,6 +1,18 @@
 node_modules/
 dist/
+.screenshots/
 .vite/
 *.local
 .DS_Store
 Thumbs.db
+
+# local tooling and build logs
+.tools/
+*.log
+
+# generated / verification artifacts
+delivery-check/
+delivery-screenshots/
+markdown/
+Resources-GPT-Review/
+Resources-GPT-Review.zip

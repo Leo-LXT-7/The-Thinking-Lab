@@ -1,0 +1,49 @@
+/* ===== The Mind of Charlie Munger — compiled edition =====
+   Volume Four arrived as a single-file book in its own vocabulary. The
+   extractor rewrites it into the paper-edition markup, so almost everything
+   is covered by `book.css`. Only these pieces have no counterpart there.
+   All rules are scoped by `data-book` so they cannot leak into other volumes. */
+
+/* Volumes without part photography drop the sidebar thumbnail column; without
+   this the 48px placeholder squeezes every title into a word-per-line stack. */
+.reader-scope[data-book='the-mind-of-charlie-munger'] .np {
+  grid-template-columns: 1fr;
+}
+
+/* Part openers here run straight from the subtitle into prose (there is no
+   chapter list to create the gap), so the subtitle needs its own breathing room. */
+.reader-scope[data-book='the-mind-of-charlie-munger'] .part .psub {
+  margin-bottom: 26px;
+}
+
+.reader-scope[data-book='the-mind-of-charlie-munger'] .chsub {
+  margin: -8px 0 0;
+  color: var(--ink-3);
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.65;
+}
+
+/* The introduction and conclusion use their label as the heading, with the
+   subtitle directly underneath; tighten that gap so it reads as one block. */
+.reader-scope[data-book='the-mind-of-charlie-munger'] .open .lbl {
+  margin: -6px 0 26px;
+  font-size: 16px;
+  color: var(--ink-3);
+}
+
+/* Two worked formulas (the margin-of-safety test and compounding) are kept
+   as monospaced blocks rather than prose. */
+.reader-scope[data-book='the-mind-of-charlie-munger'] .formula {
+  margin: 1.5em 0;
+  padding: 13px 18px;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: var(--paper-2);
+  font-family: var(--mono, ui-monospace, 'SF Mono', Consolas, monospace);
+  font-size: 13.5px;
+  line-height: 1.7;
+  letter-spacing: 0.02em;
+  color: var(--ink-2);
+  overflow-x: auto;
+}

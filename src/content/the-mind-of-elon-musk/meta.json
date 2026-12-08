@@ -1,0 +1,550 @@
+{
+  "slug": "the-mind-of-elon-musk",
+  "title": "The Mind of Elon Musk",
+  "subtitle": "Understanding the Ideas Behind the Man",
+  "description": "A curated intellectual portrait of Elon Musk through his own words, ideas, decisions, and worldview.",
+  "series": "The Thinking Lab Library",
+  "volume": "Volume One",
+  "coverImage": "/book-assets/the-mind-of-elon-musk/cover.jpg",
+  "coverAlt": "Elon Musk",
+  "wordCount": 22202,
+  "chapterCount": 39,
+  "sectionCount": 61,
+  "readingMinutes": 99,
+  "openingCount": 6,
+  "closingCount": 6,
+  "parts": [
+    {
+      "id": "p1",
+      "number": "Part I",
+      "title": "How to Think",
+      "subtitle": "The Foundations of a Different Way of Seeing the World",
+      "tagline": "Understanding reality before attempting to change it.",
+      "image": "/book-assets/the-mind-of-elon-musk/part-1.jpg",
+      "imagePosition": "58% 42%",
+      "wordCount": 3065,
+      "chapters": [
+        {
+          "id": "p1c1",
+          "title": "First Principles: Thinking from the Ground Up",
+          "sections": [
+            {
+              "no": "1.1",
+              "title": "Beyond Conventional Wisdom"
+            },
+            {
+              "no": "1.2",
+              "title": "The Physics Approach"
+            },
+            {
+              "no": "1.3",
+              "title": "The Rocket Example: Questioning the Cost of Reality"
+            },
+            {
+              "no": "1.4",
+              "title": "The Difference Between a Constraint and an Assumption"
+            }
+          ]
+        },
+        {
+          "id": "p1c2",
+          "title": "Questioning Assumptions: Are We Solving the Right Problem?",
+          "sections": [
+            {
+              "no": "2.1",
+              "title": "The Danger of Inherited Requirements"
+            },
+            {
+              "no": "2.2",
+              "title": "The Five-Step Algorithm"
+            }
+          ]
+        },
+        {
+          "id": "p1c3",
+          "title": "Rationality: The Discipline of Being Less Wrong",
+          "sections": [
+            {
+              "no": "3.1",
+              "title": "The Need to Challenge Your Own Beliefs"
+            },
+            {
+              "no": "3.2",
+              "title": "The Problem of Wishful Thinking"
+            },
+            {
+              "no": "3.3",
+              "title": "Negative Feedback as an Intellectual Tool"
+            }
+          ]
+        },
+        {
+          "id": "p1c4",
+          "title": "The Limits of Thinking from First Principles",
+          "sections": [
+            {
+              "no": "4.1",
+              "title": "Not Every Problem Requires Reconstruction"
+            },
+            {
+              "no": "4.2",
+              "title": "The Cost of Independent Thinking"
+            },
+            {
+              "no": "4.3",
+              "title": "First Principles Do Not Guarantee Correct Decisions"
+            }
+          ]
+        },
+        {
+          "id": "p1c5",
+          "title": "The Architecture of Musk’s Thinking",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "number": "Part II",
+      "title": "How to Build",
+      "subtitle": "Turning Ideas into Reality",
+      "tagline": "The difference between imagining the future and engineering it.",
+      "image": "/book-assets/the-mind-of-elon-musk/part-2.jpg",
+      "imagePosition": "50% 62%",
+      "wordCount": 2211,
+      "chapters": [
+        {
+          "id": "p2c1",
+          "title": "Engineering Is the Art of Making Reality Work",
+          "sections": [
+            {
+              "no": "1.1",
+              "title": "From Possibility to Functionality"
+            },
+            {
+              "no": "1.2",
+              "title": "The Importance of Physical Reality"
+            },
+            {
+              "no": "1.3",
+              "title": "Thinking in Systems"
+            }
+          ]
+        },
+        {
+          "id": "p2c2",
+          "title": "The Machine That Builds the Machine",
+          "sections": [
+            {
+              "no": "2.1",
+              "title": "Manufacturing Is Not an Afterthought"
+            },
+            {
+              "no": "2.2",
+              "title": "The Machine That Makes the Machine"
+            },
+            {
+              "no": "2.3",
+              "title": "The Difficulty of Scaling"
+            },
+            {
+              "no": "2.4",
+              "title": "The Relationship Between Design and Production"
+            }
+          ]
+        },
+        {
+          "id": "p2c3",
+          "title": "Innovation Through Iteration",
+          "sections": [
+            {
+              "no": "3.1",
+              "title": "Build, Test, Learn, Repeat"
+            }
+          ]
+        },
+        {
+          "id": "p2c4",
+          "title": "Integration: Designing the Whole System",
+          "sections": [
+            {
+              "no": "4.1",
+              "title": "Why Integration Matters"
+            },
+            {
+              "no": "4.2",
+              "title": "Software and Hardware"
+            }
+          ]
+        },
+        {
+          "id": "p2c5",
+          "title": "The Engineering Mindset",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "number": "Part III",
+      "title": "How to Execute",
+      "subtitle": "Turning Ambition into Results",
+      "tagline": "The philosophy of speed, urgency, focus, and relentless execution.",
+      "image": "/book-assets/the-mind-of-elon-musk/part-3.jpg",
+      "imagePosition": "50% 55%",
+      "wordCount": 2822,
+      "chapters": [
+        {
+          "id": "p3c1",
+          "title": "Speed Is a Competitive Advantage",
+          "sections": [
+            {
+              "no": "1.1",
+              "title": "Time Is More Than a Scheduling Variable"
+            },
+            {
+              "no": "1.2",
+              "title": "The Value of Shorter Feedback Loops"
+            },
+            {
+              "no": "1.3",
+              "title": "Speed Must Follow Direction"
+            }
+          ]
+        },
+        {
+          "id": "p3c2",
+          "title": "Urgency: Creating a Bias Toward Action",
+          "sections": [
+            {
+              "no": "2.1",
+              "title": "Why Organizations Move Slowly"
+            },
+            {
+              "no": "2.2",
+              "title": "A Sense of Urgency"
+            },
+            {
+              "no": "2.3",
+              "title": "The Difference Between Urgency and Panic"
+            }
+          ]
+        },
+        {
+          "id": "p3c3",
+          "title": "Focus: Concentrating Effort on What Matters",
+          "sections": [
+            {
+              "no": "3.1",
+              "title": "The Problem of Too Many Priorities"
+            },
+            {
+              "no": "3.2",
+              "title": "The Critical Path"
+            },
+            {
+              "no": "3.3",
+              "title": "Focus Is Also About Saying No"
+            }
+          ]
+        },
+        {
+          "id": "p3c4",
+          "title": "Ownership: Stay Close to the Problem",
+          "sections": [
+            {
+              "no": "4.1",
+              "title": "Management Without Understanding"
+            },
+            {
+              "no": "4.2",
+              "title": "Go to the Source"
+            },
+            {
+              "no": "4.3",
+              "title": "Responsibility Must Be Clear"
+            }
+          ]
+        },
+        {
+          "id": "p3c5",
+          "title": "Ambitious Goals and the Limits of Optimism",
+          "sections": [
+            {
+              "no": "5.1",
+              "title": "Thinking Beyond Conventional Timelines"
+            },
+            {
+              "no": "5.2",
+              "title": "The Power of a Difficult Objective"
+            },
+            {
+              "no": "5.3",
+              "title": "Optimism and Reality"
+            }
+          ]
+        },
+        {
+          "id": "p3c6",
+          "title": "Decision-Making Under Pressure",
+          "sections": [
+            {
+              "no": "6.1",
+              "title": "The Cost of Delayed Decisions"
+            },
+            {
+              "no": "6.2",
+              "title": "Reversible and Irreversible Decisions"
+            },
+            {
+              "no": "6.3",
+              "title": "Learning from Mistakes"
+            }
+          ]
+        },
+        {
+          "id": "p3c7",
+          "title": "The Execution System",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "number": "Part IV",
+      "title": "How to Build Companies",
+      "subtitle": "Building Organizations That Can Change the World",
+      "tagline": "People, culture, leadership, and the architecture of extraordinary companies.",
+      "image": "/book-assets/the-mind-of-elon-musk/part-4.jpg",
+      "imagePosition": "50% 50%",
+      "wordCount": 3572,
+      "chapters": [
+        {
+          "id": "p4c1",
+          "title": "Mission Before Organization",
+          "sections": [
+            {
+              "no": "1.1",
+              "title": "Why Does the Company Exist?"
+            },
+            {
+              "no": "1.2",
+              "title": "The Mission as a Strategic Filter"
+            }
+          ]
+        },
+        {
+          "id": "p4c2",
+          "title": "Talent: Find People Who Can Build",
+          "sections": [
+            {
+              "no": "2.1",
+              "title": "Credentials Are Not the Same as Capability"
+            },
+            {
+              "no": "2.2",
+              "title": "The Power of Transferable Talent"
+            },
+            {
+              "no": "2.3",
+              "title": "Evidence of Exceptional Ability"
+            },
+            {
+              "no": "2.4",
+              "title": "Talent Is Not Enough"
+            }
+          ]
+        },
+        {
+          "id": "p4c3",
+          "title": "The Structure of the Organization",
+          "sections": [
+            {
+              "no": "3.1",
+              "title": "Fewer Layers, Shorter Communication"
+            },
+            {
+              "no": "3.2",
+              "title": "Information Should Move Across Departments"
+            },
+            {
+              "no": "3.3",
+              "title": "Simple Communication"
+            }
+          ]
+        },
+        {
+          "id": "p4c4",
+          "title": "Leadership: Stay Close to the Work",
+          "sections": [
+            {
+              "no": "4.1",
+              "title": "Leadership Through Technical Understanding"
+            },
+            {
+              "no": "4.2",
+              "title": "Go to the Source"
+            },
+            {
+              "no": "4.3",
+              "title": "The Strength and Weakness of Founder Involvement"
+            }
+          ]
+        },
+        {
+          "id": "p4c5",
+          "title": "Vertical Integration: Control the Critical Parts",
+          "sections": [
+            {
+              "no": "5.1",
+              "title": "Why Outsourcing Is Not Always the Answer"
+            },
+            {
+              "no": "5.2",
+              "title": "The Strategic Value of Integration"
+            },
+            {
+              "no": "5.3",
+              "title": "Integration Has a Cost"
+            }
+          ]
+        },
+        {
+          "id": "p4c6",
+          "title": "Culture: High Standards and High Expectations",
+          "sections": [
+            {
+              "no": "6.1",
+              "title": "Culture Is What the Organization Actually Rewards"
+            },
+            {
+              "no": "6.2",
+              "title": "The Meaning of Hardcore"
+            },
+            {
+              "no": "6.3",
+              "title": "The Human Cost of Intensity"
+            }
+          ]
+        },
+        {
+          "id": "p4c7",
+          "title": "Building Beyond the Founder",
+          "sections": [
+            {
+              "no": "7.1",
+              "title": "From Founder-Led to Organization-Led"
+            },
+            {
+              "no": "7.2",
+              "title": "The Importance of Strong Operational Leaders"
+            },
+            {
+              "no": "7.3",
+              "title": "The Founder as a Source of Direction"
+            }
+          ]
+        },
+        {
+          "id": "p4c8",
+          "title": "The Architecture of Musk’s Company-Building Philosophy",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "number": "Part V",
+      "title": "How to See the Future",
+      "subtitle": "Technology and Human Civilization",
+      "tagline": "Where technological optimism meets the questions it cannot answer.",
+      "image": "/book-assets/the-mind-of-elon-musk/part-5.jpg",
+      "imagePosition": "48% 52%",
+      "wordCount": 5184,
+      "chapters": [
+        {
+          "id": "p5c1",
+          "title": "Artificial Intelligence: The Double-Edged Technology",
+          "sections": []
+        },
+        {
+          "id": "p5c2",
+          "title": "Robotics: When Intelligence Enters the Physical World",
+          "sections": []
+        },
+        {
+          "id": "p5c3",
+          "title": "Energy: Building the Infrastructure of a Sustainable Civilization",
+          "sections": []
+        },
+        {
+          "id": "p5c4",
+          "title": "Becoming a Multi-Planetary Species",
+          "sections": []
+        },
+        {
+          "id": "p5c5",
+          "title": "The Architecture of Musk’s Future Vision",
+          "sections": []
+        },
+        {
+          "id": "p5c6",
+          "title": "Optimism, Uncertainty, and the Price of the Future",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "number": "Part VI",
+      "title": "How to Live",
+      "subtitle": "The Human Being Behind the Ambition",
+      "tagline": "Work, risk, curiosity, failure—and what makes a life worth living.",
+      "image": "/book-assets/the-mind-of-elon-musk/part-6.jpg",
+      "imagePosition": "52% 46%",
+      "wordCount": 4894,
+      "chapters": [
+        {
+          "id": "p6c1",
+          "title": "Ambition: Choosing a Life Larger Than Comfort",
+          "sections": []
+        },
+        {
+          "id": "p6c2",
+          "title": "Work: The Discipline and the Cost of Intensity",
+          "sections": []
+        },
+        {
+          "id": "p6c3",
+          "title": "Curiosity: The Habit of Learning Beyond Your Field",
+          "sections": []
+        },
+        {
+          "id": "p6c4",
+          "title": "Failure: The Price of Attempting the Difficult",
+          "sections": []
+        },
+        {
+          "id": "p6c5",
+          "title": "Risk, Uncertainty, and the Courage to Decide",
+          "sections": []
+        },
+        {
+          "id": "p6c6",
+          "title": "Happiness, Relationships, and the Human Cost of Ambition",
+          "sections": []
+        },
+        {
+          "id": "p6c7",
+          "title": "The Meaning of Life: Understanding the Universe",
+          "sections": []
+        },
+        {
+          "id": "p6c8",
+          "title": "The Architecture of Musk’s Personal Philosophy",
+          "sections": []
+        }
+      ]
+    }
+  ]
+}

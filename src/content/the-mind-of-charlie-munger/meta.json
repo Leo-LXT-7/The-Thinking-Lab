@@ -1,0 +1,770 @@
+{
+  "slug": "the-mind-of-charlie-munger",
+  "title": "The Mind of Charlie Munger",
+  "subtitle": "Mental Models, Rationality, and the Art of Better Thinking",
+  "description": "A curated intellectual portrait of Charlie Munger: how a latticework of mental models, honest uncertainty, and a disciplined avoidance of stupidity produce better judgment.",
+  "series": "The Thinking Lab Library",
+  "volume": "Volume Four",
+  "coverImage": "/book-assets/the-mind-of-charlie-munger/cover.jpg",
+  "coverAlt": "Charlie Munger",
+  "wordCount": 25070,
+  "chapterCount": 20,
+  "sectionCount": 143,
+  "readingMinutes": 111,
+  "openingCount": 0,
+  "closingCount": 0,
+  "parts": [
+    {
+      "id": "p1",
+      "number": "Part I",
+      "title": "Building a Better Mind",
+      "subtitle": "The Foundations of Worldly Wisdom",
+      "tagline": "",
+      "image": "",
+      "imagePosition": "50% 50%",
+      "wordCount": 3196,
+      "chapters": [
+        {
+          "id": "p1c1",
+          "title": "The Pursuit of Wisdom",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Intelligence Is a Tool, Not a System"
+            },
+            {
+              "no": "2.",
+              "title": "Knowing the Name Is Not Knowing the Thing"
+            },
+            {
+              "no": "3.",
+              "title": "Wisdom Begins with Honest Uncertainty"
+            },
+            {
+              "no": "4.",
+              "title": "The Pursuit of Lifelong Improvement"
+            }
+          ]
+        },
+        {
+          "id": "p1c2",
+          "title": "The Latticework of Mental Models",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "A Model Is a Compressed Explanation of How the World Works"
+            },
+            {
+              "no": "2.",
+              "title": "Why Isolated Facts Are Less Useful Than Connected Ones"
+            },
+            {
+              "no": "3.",
+              "title": "The Hammer and the One-Dimensional Mind"
+            },
+            {
+              "no": "4.",
+              "title": "Building the Lattice"
+            }
+          ]
+        },
+        {
+          "id": "p1c3",
+          "title": "Learning Across Disciplines",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "The World Does Not Organize Itself by Department"
+            },
+            {
+              "no": "2.",
+              "title": "Borrow Fundamentals from the Core Sciences"
+            },
+            {
+              "no": "3.",
+              "title": "Connect Ideas Across Fields"
+            },
+            {
+              "no": "4.",
+              "title": "Build a Personal Intellectual Framework"
+            }
+          ]
+        },
+        {
+          "id": "p1c4",
+          "title": "The Art of Continuous Learning",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Reading as a Foundational Habit"
+            },
+            {
+              "no": "2.",
+              "title": "Learn from Mistakes and Experience"
+            },
+            {
+              "no": "3.",
+              "title": "Follow Curiosity with Discipline"
+            },
+            {
+              "no": "4.",
+              "title": "The Compounding Effect of Knowledge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "number": "Part II",
+      "title": "The Psychology of Human Misjudgment",
+      "subtitle": "Understanding Why Smart People Make Stupid Decisions",
+      "tagline": "",
+      "image": "",
+      "imagePosition": "50% 50%",
+      "wordCount": 6852,
+      "chapters": [
+        {
+          "id": "p2c5",
+          "title": "The Architecture of Human Misjudgment",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "The Problem Is Not a Lack of Intelligence"
+            },
+            {
+              "no": "2.",
+              "title": "The Mind Uses Shortcuts"
+            },
+            {
+              "no": "3.",
+              "title": "Psychological Tendencies Reinforce One Another"
+            },
+            {
+              "no": "4.",
+              "title": "The Difference Between Knowing and Recognizing"
+            },
+            {
+              "no": "5.",
+              "title": "The Objective: Reduce Predictable Errors"
+            }
+          ]
+        },
+        {
+          "id": "p2c6",
+          "title": "The Hidden Forces Behind Human Behavior",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "People Respond to Incentives"
+            },
+            {
+              "no": "2.",
+              "title": "Incentives Can Distort Information"
+            },
+            {
+              "no": "3.",
+              "title": "Social Proof: The Power of Following Others"
+            },
+            {
+              "no": "4.",
+              "title": "Authority and the Desire to Follow"
+            },
+            {
+              "no": "5.",
+              "title": "Incentives, Social Proof, and Authority Can Combine"
+            },
+            {
+              "no": "6.",
+              "title": "Examine the System, Not Just the Individual"
+            }
+          ]
+        },
+        {
+          "id": "p2c7",
+          "title": "The Traps of the Human Mind",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Reward and Punishment Superresponse Tendency"
+            },
+            {
+              "no": "2.",
+              "title": "Liking and Loving Tendency"
+            },
+            {
+              "no": "3.",
+              "title": "Disliking and Hating Tendency"
+            },
+            {
+              "no": "4.",
+              "title": "Doubt-Avoidance Tendency"
+            },
+            {
+              "no": "5.",
+              "title": "Inconsistency-Avoidance Tendency"
+            },
+            {
+              "no": "6.",
+              "title": "Curiosity Tendency"
+            },
+            {
+              "no": "7.",
+              "title": "Envy and Jealousy Tendency"
+            },
+            {
+              "no": "8.",
+              "title": "Reciprocation Tendency"
+            },
+            {
+              "no": "9.",
+              "title": "Influence-from-Mere-Association Tendency"
+            },
+            {
+              "no": "10.",
+              "title": "Overoptimism Tendency"
+            },
+            {
+              "no": "11.",
+              "title": "Loss-Avoidance Tendency"
+            },
+            {
+              "no": "12.",
+              "title": "Social-Proof Tendency"
+            },
+            {
+              "no": "13.",
+              "title": "Contrast-Misreaction Tendency"
+            },
+            {
+              "no": "14.",
+              "title": "Stress-Influence Tendency"
+            },
+            {
+              "no": "15.",
+              "title": "Availability-Misweighing Tendency"
+            },
+            {
+              "no": "16.",
+              "title": "Use-It-or-Lose-It Tendency"
+            },
+            {
+              "no": "17.",
+              "title": "Drug-Misinfluence Tendency"
+            },
+            {
+              "no": "18.",
+              "title": "Mis-Gambling-Compulsion Tendency"
+            },
+            {
+              "no": "19.",
+              "title": "Bias from Overinfluence of Stressful Experience"
+            },
+            {
+              "no": "20.",
+              "title": "Compound Effects and the Importance of Multiple Tendencies"
+            }
+          ]
+        },
+        {
+          "id": "p2c8",
+          "title": "The Lollapalooza Effect",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Why One Bias Is Often Not Enough to Explain Behavior"
+            },
+            {
+              "no": "2.",
+              "title": "The Anatomy of a Lollapalooza Effect"
+            },
+            {
+              "no": "3.",
+              "title": "The Business Example: When Incentives Create Organizational Failure"
+            },
+            {
+              "no": "4.",
+              "title": "The Positive Lollapalooza Effect"
+            },
+            {
+              "no": "5.",
+              "title": "Why Extreme Situations Deserve Special Attention"
+            },
+            {
+              "no": "6.",
+              "title": "Build Systems That Resist Harmful Combinations"
+            }
+          ]
+        },
+        {
+          "id": "p2c9",
+          "title": "Becoming Your Own Best Critic",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "The Hardest Person to Evaluate Is Yourself"
+            },
+            {
+              "no": "2.",
+              "title": "Learn to Disagree with Yourself"
+            },
+            {
+              "no": "3.",
+              "title": "Separate Facts, Interpretations, and Emotions"
+            },
+            {
+              "no": "4.",
+              "title": "Make Your Thinking Visible"
+            },
+            {
+              "no": "5.",
+              "title": "Distinguish Decision Quality from Outcome Quality"
+            },
+            {
+              "no": "6.",
+              "title": "Develop a Habit of Admitting Mistakes"
+            },
+            {
+              "no": "7.",
+              "title": "Use Other People to Find Your Blind Spots"
+            },
+            {
+              "no": "8.",
+              "title": "The Discipline of Self-Correction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "number": "Part III",
+      "title": "The Discipline of Rational Thinking",
+      "subtitle": "How to Think Clearly and Avoid Stupidity",
+      "tagline": "",
+      "image": "",
+      "imagePosition": "50% 50%",
+      "wordCount": 4451,
+      "chapters": [
+        {
+          "id": "p3c10",
+          "title": "Inversion: Thinking Backward",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "The Conventional Way of Thinking"
+            },
+            {
+              "no": "2.",
+              "title": "Ask What Would Guarantee Failure"
+            },
+            {
+              "no": "3.",
+              "title": "The Mathematics of Survival"
+            },
+            {
+              "no": "4.",
+              "title": "Invert Your Personal Goals"
+            },
+            {
+              "no": "5.",
+              "title": "The Difference Between Avoiding Failure and Achieving Success"
+            },
+            {
+              "no": "6.",
+              "title": "Use Inversion Before Important Decisions"
+            }
+          ]
+        },
+        {
+          "id": "p3c11",
+          "title": "The Circle of Competence",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "The Danger of False Expertise"
+            },
+            {
+              "no": "2.",
+              "title": "What Is a Circle of Competence?"
+            },
+            {
+              "no": "3.",
+              "title": "Competence Is Not the Same as Familiarity"
+            },
+            {
+              "no": "4.",
+              "title": "The Importance of Knowing the Boundary"
+            },
+            {
+              "no": "5.",
+              "title": "Expanding the Circle Through Deliberate Learning"
+            },
+            {
+              "no": "6.",
+              "title": "The Circle of Competence and Investing"
+            },
+            {
+              "no": "7.",
+              "title": "The Value of Saying \"I Don't Know\""
+            }
+          ]
+        },
+        {
+          "id": "p3c12",
+          "title": "The Importance of Incentives",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "A Principle That Explains More Than We Expect"
+            },
+            {
+              "no": "2.",
+              "title": "Incentives Can Override Stated Values"
+            },
+            {
+              "no": "3.",
+              "title": "Incentives Shape Information"
+            },
+            {
+              "no": "4.",
+              "title": "The Principal-Agent Problem"
+            },
+            {
+              "no": "5.",
+              "title": "Good Incentives Can Improve Human Behavior"
+            },
+            {
+              "no": "6.",
+              "title": "Understand Your Own Incentives"
+            },
+            {
+              "no": "7.",
+              "title": "Design Incentives Before Expecting Better Behavior"
+            }
+          ]
+        },
+        {
+          "id": "p3c13",
+          "title": "The Power of Simplicity",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Complexity Can Create the Illusion of Intelligence"
+            },
+            {
+              "no": "2.",
+              "title": "The Danger of the Man with a Hammer"
+            },
+            {
+              "no": "3.",
+              "title": "Identify the Critical Variables"
+            },
+            {
+              "no": "4.",
+              "title": "Simplicity Requires Deep Understanding"
+            },
+            {
+              "no": "5.",
+              "title": "Use Fundamental Principles"
+            },
+            {
+              "no": "6.",
+              "title": "Avoid False Precision"
+            },
+            {
+              "no": "7.",
+              "title": "Simplicity in Decision-Making"
+            },
+            {
+              "no": "8.",
+              "title": "The Discipline of Ignoring What Does Not Matter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "number": "Part IV",
+      "title": "The Philosophy of Great Investing and Business",
+      "subtitle": "Understanding Value, Opportunity, and Long-Term Thinking",
+      "tagline": "",
+      "image": "",
+      "imagePosition": "50% 50%",
+      "wordCount": 4934,
+      "chapters": [
+        {
+          "id": "p4c14",
+          "title": "The Economics of Great Businesses",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "The Evolution from Cheap Assets to Great Businesses"
+            },
+            {
+              "no": "2.",
+              "title": "The Economics of a Great Business"
+            },
+            {
+              "no": "3.",
+              "title": "The Importance of Competitive Advantage"
+            },
+            {
+              "no": "4.",
+              "title": "The Difference Between a Good Product and a Good Business"
+            },
+            {
+              "no": "5.",
+              "title": "The Ability to Reinvest Capital"
+            },
+            {
+              "no": "6.",
+              "title": "Why Great Businesses Can Be Difficult to Find"
+            },
+            {
+              "no": "7.",
+              "title": "Quality Does Not Eliminate Valuation"
+            }
+          ]
+        },
+        {
+          "id": "p4c15",
+          "title": "The Margin of Safety",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "The Future Is Not Knowable with Precision"
+            },
+            {
+              "no": "2.",
+              "title": "Price and Value Are Different"
+            },
+            {
+              "no": "3.",
+              "title": "Why the Margin of Safety Matters"
+            },
+            {
+              "no": "4.",
+              "title": "The Margin of Safety Is More Than a Discount"
+            },
+            {
+              "no": "5.",
+              "title": "The Danger of Leverage"
+            },
+            {
+              "no": "6.",
+              "title": "A Good Business Can Still Be a Bad Investment"
+            },
+            {
+              "no": "7.",
+              "title": "Avoid the Need for Perfect Predictions"
+            },
+            {
+              "no": "8.",
+              "title": "The Psychological Challenge"
+            }
+          ]
+        },
+        {
+          "id": "p4c16",
+          "title": "The Power of Compounding",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Small Differences Become Large Over Time"
+            },
+            {
+              "no": "2.",
+              "title": "The Importance of Time"
+            },
+            {
+              "no": "3.",
+              "title": "The Economics of Reinvestment"
+            },
+            {
+              "no": "4.",
+              "title": "The Difference Between Growth and Compounding"
+            },
+            {
+              "no": "5.",
+              "title": "The Destructive Power of Losses"
+            },
+            {
+              "no": "6.",
+              "title": "The Importance of Not Interrupting the Process"
+            },
+            {
+              "no": "7.",
+              "title": "Compounding Beyond Money"
+            },
+            {
+              "no": "8.",
+              "title": "Patience Is an Economic Advantage"
+            }
+          ]
+        },
+        {
+          "id": "p4c17",
+          "title": "The Art of Saying No",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "The Myth That More Activity Means More Progress"
+            },
+            {
+              "no": "2.",
+              "title": "The Cost of Saying Yes"
+            },
+            {
+              "no": "3.",
+              "title": "The Power of a Narrow Decision Funnel"
+            },
+            {
+              "no": "4.",
+              "title": "The Importance of Waiting for the Right Opportunity"
+            },
+            {
+              "no": "5.",
+              "title": "The Psychological Pressure to Participate"
+            },
+            {
+              "no": "6.",
+              "title": "Saying No in Business"
+            },
+            {
+              "no": "7.",
+              "title": "Saying No in Personal Life"
+            },
+            {
+              "no": "8.",
+              "title": "The Difference Between Patience and Passivity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "number": "Part V",
+      "title": "The Principles of a Well-lived Life",
+      "subtitle": "Character, Integrity, and the Pursuit of a Better Life",
+      "tagline": "",
+      "image": "",
+      "imagePosition": "50% 50%",
+      "wordCount": 4625,
+      "chapters": [
+        {
+          "id": "p5c18",
+          "title": "The Power of Rational Expectations",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "The Difference Between Reality and Desire"
+            },
+            {
+              "no": "2.",
+              "title": "The Danger of Unrealistic Expectations"
+            },
+            {
+              "no": "3.",
+              "title": "Wanting Less Can Be a Form of Strength"
+            },
+            {
+              "no": "4.",
+              "title": "The Relationship Between Expectations and Incentives"
+            },
+            {
+              "no": "5.",
+              "title": "Happiness and the Discipline of Enough"
+            },
+            {
+              "no": "6.",
+              "title": "Practical Applications"
+            }
+          ]
+        },
+        {
+          "id": "p5c19",
+          "title": "Integrity and the Seamless Web of Deserved Trust",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Trust Is Built Through Consistent Behavior"
+            },
+            {
+              "no": "2.",
+              "title": "The Economics of Trust"
+            },
+            {
+              "no": "3.",
+              "title": "Why Dishonesty Is a Poor Long-Term Strategy"
+            },
+            {
+              "no": "4.",
+              "title": "The Difference Between Being Trusted and Deserving Trust"
+            },
+            {
+              "no": "5.",
+              "title": "Integrity Requires Courage"
+            },
+            {
+              "no": "6.",
+              "title": "Trust Within Organizations"
+            },
+            {
+              "no": "7.",
+              "title": "Integrity and the Quality of Your Circle"
+            },
+            {
+              "no": "8.",
+              "title": "Practical Applications"
+            }
+          ]
+        },
+        {
+          "id": "p5c20",
+          "title": "The Art of Living Well",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Avoiding Ruin Comes Before Maximizing Success"
+            },
+            {
+              "no": "2.",
+              "title": "Build a Life Around Useful Habits"
+            },
+            {
+              "no": "3.",
+              "title": "Choose Your Role Models Carefully"
+            },
+            {
+              "no": "4.",
+              "title": "Protect Your Independence of Mind"
+            },
+            {
+              "no": "5.",
+              "title": "Eliminate Sources of Avoidable Misery"
+            },
+            {
+              "no": "6.",
+              "title": "Simplicity Is a Form of Freedom"
+            },
+            {
+              "no": "7.",
+              "title": "The Importance of Relationships"
+            },
+            {
+              "no": "8.",
+              "title": "Wealth Is a Means, Not a Complete Philosophy of Life"
+            },
+            {
+              "no": "9.",
+              "title": "The Architecture of a Better Life"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

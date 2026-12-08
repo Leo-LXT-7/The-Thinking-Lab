@@ -1,0 +1,986 @@
+{
+  "slug": "the-mind-of-naval-ravikant",
+  "title": "The Mind of Naval Ravikant",
+  "subtitle": "Wealth, Leverage, Happiness & The Art of Living Well",
+  "description": "An independent six-part study of Naval Ravikant's ideas on wealth, specific knowledge, leverage, judgment, long-term games, and happiness.",
+  "series": "The Thinking Lab Library",
+  "volume": "Volume Three",
+  "coverImage": "/book-assets/the-mind-of-naval-ravikant/cover.jpg",
+  "coverAlt": "Naval Ravikant",
+  "wordCount": 26795,
+  "chapterCount": 24,
+  "sectionCount": 191,
+  "readingMinutes": 119,
+  "openingCount": 0,
+  "closingCount": 0,
+  "parts": [
+    {
+      "id": "p1",
+      "number": "Part I",
+      "title": "Rethinking Wealth",
+      "subtitle": "The Philosophy of Wealth Creation",
+      "tagline": "Wealth is not a salary. It is the capacity to create value that outlives your hours.",
+      "image": "",
+      "imagePosition": "50% 50%",
+      "wordCount": 3644,
+      "chapters": [
+        {
+          "id": "p1c1",
+          "title": "Wealth Is Not Money",
+          "sections": [
+            {
+              "no": "1.1",
+              "title": "The Confusion Between Money and Wealth"
+            },
+            {
+              "no": "1.2",
+              "title": "Wealth Is Productive"
+            },
+            {
+              "no": "1.3",
+              "title": "The Difference Between Being Rich and Being Wealthy"
+            },
+            {
+              "no": "1.4",
+              "title": "Why This Changes Your Strategy"
+            },
+            {
+              "no": "1.5",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "1.6",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p1c2",
+          "title": "Escape the Rat Race",
+          "sections": [
+            {
+              "no": "2.1",
+              "title": "The Invisible Cycle"
+            },
+            {
+              "no": "2.2",
+              "title": "Lifestyle Inflation"
+            },
+            {
+              "no": "2.3",
+              "title": "The Cost of Selling Your Time"
+            },
+            {
+              "no": "2.4",
+              "title": "Financial Freedom Begins With Optionality"
+            },
+            {
+              "no": "2.5",
+              "title": "The Transition From Income to Independence"
+            },
+            {
+              "no": "2.6",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "2.7",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p1c3",
+          "title": "Seek Wealth, Not Status",
+          "sections": [
+            {
+              "no": "3.1",
+              "title": "The Social Competition Nobody Can Win"
+            },
+            {
+              "no": "3.2",
+              "title": "Wealth and Status Follow Different Rules"
+            },
+            {
+              "no": "3.3",
+              "title": "The Hidden Cost of Status Seeking"
+            },
+            {
+              "no": "3.4",
+              "title": "Build Something Instead of Trying to Look Important"
+            },
+            {
+              "no": "3.5",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "3.6",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p1c4",
+          "title": "Become a Creator of Value",
+          "sections": [
+            {
+              "no": "4.1",
+              "title": "The Fundamental Economic Question"
+            },
+            {
+              "no": "4.2",
+              "title": "The Difference Between Effort and Value"
+            },
+            {
+              "no": "4.3",
+              "title": "Learn to See Problems as Opportunities"
+            },
+            {
+              "no": "4.4",
+              "title": "Create Value at Scale"
+            },
+            {
+              "no": "4.5",
+              "title": "Become a Builder, Not Just a Consumer"
+            },
+            {
+              "no": "4.6",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "4.7",
+              "title": "Practical Application"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "number": "Part II",
+      "title": "The Specific Knowledge",
+      "subtitle": "Discovering Your Unique Competitive Advantage",
+      "tagline": "The knowledge that cannot be taught is the only advantage that cannot be copied.",
+      "image": "",
+      "imagePosition": "50% 50%",
+      "wordCount": 4531,
+      "chapters": [
+        {
+          "id": "p2c1",
+          "title": "Discover Your Specific Knowledge",
+          "sections": [
+            {
+              "no": "5.1",
+              "title": "Beyond Conventional Skills"
+            },
+            {
+              "no": "5.2",
+              "title": "Specific Knowledge Is Discovered, Not Simply Assigned"
+            },
+            {
+              "no": "5.3",
+              "title": "The Intersection of Interest, Ability, and Opportunity"
+            },
+            {
+              "no": "5.4",
+              "title": "Why Specific Knowledge Is Difficult to Replace"
+            },
+            {
+              "no": "5.5",
+              "title": "Build Depth Instead of Collecting Credentials"
+            },
+            {
+              "no": "5.6",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "5.7",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p2c2",
+          "title": "Follow Your Genuine Curiosity",
+          "sections": [
+            {
+              "no": "6.1",
+              "title": "Curiosity as a Long-Term Compass"
+            },
+            {
+              "no": "6.2",
+              "title": "The Difference Between Curiosity and Entertainment"
+            },
+            {
+              "no": "6.3",
+              "title": "Follow Questions, Not Just Trends"
+            },
+            {
+              "no": "6.4",
+              "title": "Curiosity Creates Unexpected Connections"
+            },
+            {
+              "no": "6.5",
+              "title": "The Role of Discipline"
+            },
+            {
+              "no": "6.6",
+              "title": "Curiosity as an Investment"
+            },
+            {
+              "no": "6.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "6.8",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p2c3",
+          "title": "Build Your Personal Brand",
+          "sections": [
+            {
+              "no": "7.1",
+              "title": "From Being Valuable to Being Recognized"
+            },
+            {
+              "no": "7.2",
+              "title": "Reputation Is Built Through Evidence"
+            },
+            {
+              "no": "7.3",
+              "title": "The Internet Changes the Economics of Reputation"
+            },
+            {
+              "no": "7.4",
+              "title": "Create Public Evidence of Your Thinking"
+            },
+            {
+              "no": "7.5",
+              "title": "Consistency Matters More Than Performance"
+            },
+            {
+              "no": "7.6",
+              "title": "Personal Brand and Specific Knowledge"
+            },
+            {
+              "no": "7.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "7.8",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p2c4",
+          "title": "Become Irreplaceable",
+          "sections": [
+            {
+              "no": "8.1",
+              "title": "The Difference Between Being Useful and Being Difficult to Replace"
+            },
+            {
+              "no": "8.2",
+              "title": "Move From Following Instructions to Solving Problems"
+            },
+            {
+              "no": "8.3",
+              "title": "Combine Skills That Are Rare Together"
+            },
+            {
+              "no": "8.4",
+              "title": "Ownership of Outcomes"
+            },
+            {
+              "no": "8.5",
+              "title": "The Role of Leverage"
+            },
+            {
+              "no": "8.6",
+              "title": "Irreplaceability Is Not Job Security"
+            },
+            {
+              "no": "8.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "8.8",
+              "title": "Practical Application"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "number": "Part III",
+      "title": "The Power of Leverage",
+      "subtitle": "How to Multiply Your Output",
+      "tagline": "Effort is bounded by your hours. Leverage is not.",
+      "image": "",
+      "imagePosition": "50% 50%",
+      "wordCount": 4359,
+      "chapters": [
+        {
+          "id": "p3c1",
+          "title": "The Three Forms of Leverage",
+          "sections": [
+            {
+              "no": "9.1",
+              "title": "The Meaning of Leverage"
+            },
+            {
+              "no": "9.2",
+              "title": "Labor: The First Form of Leverage"
+            },
+            {
+              "no": "9.3",
+              "title": "Capital: Using Money to Multiply Results"
+            },
+            {
+              "no": "9.4",
+              "title": "Code: Leverage Without Permission"
+            },
+            {
+              "no": "9.5",
+              "title": "Media: The Leverage of Ideas"
+            },
+            {
+              "no": "9.6",
+              "title": "The Difference Between Permissioned and Permissionless Leverage"
+            },
+            {
+              "no": "9.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "9.8",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p3c2",
+          "title": "Code and Media: Permissionless Leverage",
+          "sections": [
+            {
+              "no": "10.1",
+              "title": "A New Economic Landscape"
+            },
+            {
+              "no": "10.2",
+              "title": "Why Code Is So Powerful"
+            },
+            {
+              "no": "10.3",
+              "title": "Software as Stored Judgment"
+            },
+            {
+              "no": "10.4",
+              "title": "Why Media Is Equally Important"
+            },
+            {
+              "no": "10.5",
+              "title": "The Combination of Code and Media"
+            },
+            {
+              "no": "10.6",
+              "title": "The Democratization of Creation"
+            },
+            {
+              "no": "10.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "10.8",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p3c3",
+          "title": "Build Once, Earn Repeatedly",
+          "sections": [
+            {
+              "no": "11.1",
+              "title": "The Economics of Repeated Value"
+            },
+            {
+              "no": "11.2",
+              "title": "The Difference Between Selling Time and Building Assets"
+            },
+            {
+              "no": "11.3",
+              "title": "The Importance of Ownership"
+            },
+            {
+              "no": "11.4",
+              "title": "The Work Does Not End After Creation"
+            },
+            {
+              "no": "11.5",
+              "title": "Compounding Through Reusable Assets"
+            },
+            {
+              "no": "11.6",
+              "title": "From Service Provider to System Builder"
+            },
+            {
+              "no": "11.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "11.8",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p3c4",
+          "title": "Ownership and Equity",
+          "sections": [
+            {
+              "no": "12.1",
+              "title": "Why Ownership Matters More Than Income Alone"
+            },
+            {
+              "no": "12.2",
+              "title": "The Limits of Linear Income"
+            },
+            {
+              "no": "12.3",
+              "title": "Equity as Participation in Value Creation"
+            },
+            {
+              "no": "12.4",
+              "title": "The Importance of Alignment"
+            },
+            {
+              "no": "12.5",
+              "title": "Intellectual Property as Ownership"
+            },
+            {
+              "no": "12.6",
+              "title": "Why Ownership Requires Patience"
+            },
+            {
+              "no": "12.7",
+              "title": "Ownership Does Not Mean Taking Unnecessary Risks"
+            },
+            {
+              "no": "12.8",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "12.9",
+              "title": "Practical Application"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "number": "Part IV",
+      "title": "Judgment and Decision Making",
+      "subtitle": "The Art of Thinking Clearly",
+      "tagline": "With leverage, one good decision outweighs a thousand hours of work.",
+      "image": "",
+      "imagePosition": "50% 50%",
+      "wordCount": 4216,
+      "chapters": [
+        {
+          "id": "p4c1",
+          "title": "Judgment Is the Ultimate Skill",
+          "sections": [
+            {
+              "no": "13.1",
+              "title": "Information Is Not Judgment"
+            },
+            {
+              "no": "13.2",
+              "title": "Why Judgment Becomes More Valuable With Leverage"
+            },
+            {
+              "no": "13.3",
+              "title": "Judgment Requires Understanding Context"
+            },
+            {
+              "no": "13.4",
+              "title": "The Importance of Probabilistic Thinking"
+            },
+            {
+              "no": "13.5",
+              "title": "Judgment Is Developed Through Feedback"
+            },
+            {
+              "no": "13.6",
+              "title": "Avoiding the Illusion of Certainty"
+            },
+            {
+              "no": "13.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "13.8",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p4c2",
+          "title": "Think Independently",
+          "sections": [
+            {
+              "no": "14.1",
+              "title": "The Hidden Cost of Borrowed Opinions"
+            },
+            {
+              "no": "14.2",
+              "title": "Social Proof Is Not the Same as Truth"
+            },
+            {
+              "no": "14.3",
+              "title": "Learn to Separate Facts, Interpretations, and Opinions"
+            },
+            {
+              "no": "14.4",
+              "title": "Think From First Principles"
+            },
+            {
+              "no": "14.5",
+              "title": "The Importance of Incentives"
+            },
+            {
+              "no": "14.6",
+              "title": "Independent Thinking Requires Intellectual Courage"
+            },
+            {
+              "no": "14.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "14.8",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p4c3",
+          "title": "Learn to Love Reading",
+          "sections": [
+            {
+              "no": "15.1",
+              "title": "Reading as a Form of Leverage"
+            },
+            {
+              "no": "15.2",
+              "title": "Read for Understanding, Not Completion"
+            },
+            {
+              "no": "15.3",
+              "title": "Read Across Disciplines"
+            },
+            {
+              "no": "15.4",
+              "title": "Read Original Sources When Possible"
+            },
+            {
+              "no": "15.5",
+              "title": "Build a Personal Knowledge System"
+            },
+            {
+              "no": "15.6",
+              "title": "Reading and the Development of Taste"
+            },
+            {
+              "no": "15.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "15.8",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p4c4",
+          "title": "Understand the Power of Compounding",
+          "sections": [
+            {
+              "no": "16.1",
+              "title": "Small Advantages Can Become Enormous"
+            },
+            {
+              "no": "16.2",
+              "title": "The Mathematics of Compounding"
+            },
+            {
+              "no": "16.3",
+              "title": "Knowledge Compounds"
+            },
+            {
+              "no": "16.4",
+              "title": "Reputation Compounds"
+            },
+            {
+              "no": "16.5",
+              "title": "Relationships Compound"
+            },
+            {
+              "no": "16.6",
+              "title": "The Negative Side of Compounding"
+            },
+            {
+              "no": "16.7",
+              "title": "Time Is the Essential Ingredient"
+            },
+            {
+              "no": "16.8",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "16.9",
+              "title": "Practical Application"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "number": "Part V",
+      "title": "Playing the Long Game",
+      "subtitle": "Building Success Through Time",
+      "tagline": "Great outcomes are compounded, not collected.",
+      "image": "",
+      "imagePosition": "50% 50%",
+      "wordCount": 4126,
+      "chapters": [
+        {
+          "id": "p5c1",
+          "title": "Play Long-Term Games",
+          "sections": [
+            {
+              "no": "17.1",
+              "title": "The Difference Between Short-Term Wins and Long-Term Success"
+            },
+            {
+              "no": "17.2",
+              "title": "Repeated Games Create Different Incentives"
+            },
+            {
+              "no": "17.3",
+              "title": "Choose Games That Reward Your Strengths"
+            },
+            {
+              "no": "17.4",
+              "title": "Avoid Games You Cannot Win on Your Own Terms"
+            },
+            {
+              "no": "17.5",
+              "title": "Build Systems That Improve Through Repetition"
+            },
+            {
+              "no": "17.6",
+              "title": "The Role of Patience"
+            },
+            {
+              "no": "17.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "17.8",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p5c2",
+          "title": "Choose People You Can Work With Forever",
+          "sections": [
+            {
+              "no": "18.1",
+              "title": "The Importance of Choosing Your People"
+            },
+            {
+              "no": "18.2",
+              "title": "Trust Reduces the Cost of Cooperation"
+            },
+            {
+              "no": "18.3",
+              "title": "Shared Values Matter More Than Surface Similarity"
+            },
+            {
+              "no": "18.4",
+              "title": "Choose for Character, Not Only Capability"
+            },
+            {
+              "no": "18.5",
+              "title": "Build Relationships Before You Need Them"
+            },
+            {
+              "no": "18.6",
+              "title": "The Value of Long-Term Collaboration"
+            },
+            {
+              "no": "18.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "18.8",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p5c3",
+          "title": "Reputation and Trust",
+          "sections": [
+            {
+              "no": "19.1",
+              "title": "Reputation Is an Invisible Asset"
+            },
+            {
+              "no": "19.2",
+              "title": "Trust Makes Transactions Easier"
+            },
+            {
+              "no": "19.3",
+              "title": "Reputation Accumulates Through Small Decisions"
+            },
+            {
+              "no": "19.4",
+              "title": "Reputation and Accountability"
+            },
+            {
+              "no": "19.5",
+              "title": "Reputation in the Digital World"
+            },
+            {
+              "no": "19.6",
+              "title": "The Fragility of Trust"
+            },
+            {
+              "no": "19.7",
+              "title": "Reputation and Freedom"
+            },
+            {
+              "no": "19.8",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "19.9",
+              "title": "Practical Application"
+            }
+          ]
+        },
+        {
+          "id": "p5c4",
+          "title": "Patience, Persistence, and Compounding",
+          "sections": [
+            {
+              "no": "20.1",
+              "title": "Why Valuable Things Take Time"
+            },
+            {
+              "no": "20.2",
+              "title": "Persistence Is Not Blind Repetition"
+            },
+            {
+              "no": "20.3",
+              "title": "Patience and the Ability to Delay Gratification"
+            },
+            {
+              "no": "20.4",
+              "title": "The Importance of Consistency"
+            },
+            {
+              "no": "20.5",
+              "title": "Measure Progress Without Becoming Controlled by Metrics"
+            },
+            {
+              "no": "20.6",
+              "title": "The Role of Opportunity"
+            },
+            {
+              "no": "20.7",
+              "title": "Critical Reflection"
+            },
+            {
+              "no": "20.8",
+              "title": "Practical Application"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "number": "Part VI",
+      "title": "Happiness and Freedom",
+      "subtitle": "The Art of Living Well",
+      "tagline": "Wealth is only a means. The end is a life you never need to escape from.",
+      "image": "",
+      "imagePosition": "50% 50%",
+      "wordCount": 5664,
+      "chapters": [
+        {
+          "id": "p6c1",
+          "title": "Happiness Is a Skill",
+          "sections": [
+            {
+              "no": "21.1",
+              "title": "The Mistake of Treating Happiness as a Destination"
+            },
+            {
+              "no": "21.2",
+              "title": "Happiness Is Not Constant Excitement"
+            },
+            {
+              "no": "21.3",
+              "title": "Happiness as an Internal Practice"
+            },
+            {
+              "no": "21.4",
+              "title": "The Difference Between Changing Life and Changing Your Relationship with Life"
+            },
+            {
+              "no": "21.5",
+              "title": "Happiness and the Freedom to Be Ordinary"
+            },
+            {
+              "no": "21.6",
+              "title": "Critical Reflection: Can Happiness Really Be Learned?"
+            },
+            {
+              "no": "21.7",
+              "title": "Practical Application: A Daily Happiness Review"
+            }
+          ]
+        },
+        {
+          "id": "p6c2",
+          "title": "Desire and Inner Peace",
+          "sections": [
+            {
+              "no": "22.1",
+              "title": "The Engine of Ambition"
+            },
+            {
+              "no": "22.2",
+              "title": "Wanting What You Have"
+            },
+            {
+              "no": "22.3",
+              "title": "Desire, Goals, and Obsession Are Not the Same"
+            },
+            {
+              "no": "22.4",
+              "title": "The Hidden Cost of Wanting"
+            },
+            {
+              "no": "22.5",
+              "title": "The Difference Between Discipline and Attachment"
+            },
+            {
+              "no": "22.6",
+              "title": "Ambition Without Inner Dependence"
+            },
+            {
+              "no": "22.7",
+              "title": "Critical Reflection: Is Reducing Desire Always Desirable?"
+            },
+            {
+              "no": "22.8",
+              "title": "Practical Application: Examine Your Strongest Desires"
+            }
+          ]
+        },
+        {
+          "id": "p6c3",
+          "title": "Health, Meditation, and Self-Awareness",
+          "sections": [
+            {
+              "no": "23.1",
+              "title": "The Body Is Part of the Wealth Equation"
+            },
+            {
+              "no": "23.2",
+              "title": "The Foundations of Physical Well-Being"
+            },
+            {
+              "no": "23.3",
+              "title": "Meditation as Attention Training"
+            },
+            {
+              "no": "23.4",
+              "title": "Self-Awareness and the Observer's Perspective"
+            },
+            {
+              "no": "23.5",
+              "title": "The Value of Mental Space"
+            },
+            {
+              "no": "23.6",
+              "title": "The Connection Between Health and Freedom"
+            },
+            {
+              "no": "23.7",
+              "title": "Critical Reflection: Avoid Turning Well-Being into Another Competition"
+            },
+            {
+              "no": "23.8",
+              "title": "Practical Application: Create a Sustainable Personal Baseline"
+            }
+          ]
+        },
+        {
+          "id": "p6c4",
+          "title": "Wealth as a Tool for Freedom",
+          "sections": [
+            {
+              "no": "24.1",
+              "title": "The Ultimate Purpose of Wealth"
+            },
+            {
+              "no": "24.2",
+              "title": "Three Dimensions of Freedom"
+            },
+            {
+              "no": "24.3",
+              "title": "The Paradox of Becoming Wealthy but Remaining Trapped"
+            },
+            {
+              "no": "24.4",
+              "title": "Freedom Requires Knowing What Is Enough"
+            },
+            {
+              "no": "24.5",
+              "title": "The Freedom to Choose Your Work"
+            },
+            {
+              "no": "24.6",
+              "title": "Freedom and Responsibility"
+            },
+            {
+              "no": "24.7",
+              "title": "The Difference Between Escape and Freedom"
+            },
+            {
+              "no": "24.8",
+              "title": "Critical Reflection: Is Freedom the Same as Happiness?"
+            },
+            {
+              "no": "24.9",
+              "title": "Practical Application: Define Your Freedom Target"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

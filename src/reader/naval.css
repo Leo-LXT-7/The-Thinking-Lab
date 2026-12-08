@@ -1,0 +1,618 @@
+/* ===== The Mind of Naval Ravikant — reading-system edition =====
+   The third volume was written in a different markup family (`.part-head`,
+   `.chap`, `.sec`, one conclusion per part). Its own CSS used a green accent;
+   on the platform it is re-dressed in the library's shared paper identity:
+   same tokens, same type scale, same rules as `book.css`.
+
+   Everything here is scoped by `data-book` so the two editions can share one
+   reader without leaking into each other. Base paragraph, link and chrome
+   styles still come from `book.css`. */
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cover {
+  padding: clamp(44px, 8vh, 92px) 0 18px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-eye {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 18px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-title {
+  font-family: var(--sans);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 0.98;
+  font-size: clamp(2.2rem, 5.2vw, 3.4rem);
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-title em {
+  display: inline-block;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  margin-top: 2px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-rule {
+  width: 58px;
+  height: 2px;
+  background: var(--red);
+  opacity: 0.5;
+  margin: 24px 0 18px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-sub {
+  font-family: var(--sans);
+  font-size: clamp(1rem, 2vw, 1.16rem);
+  line-height: 1.45;
+  color: var(--ink-3);
+  margin: 0;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink-2);
+  margin: 14px 0 0;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0 0;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-meta .chip {
+  position: static;
+  padding: 5px 11px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: none;
+  backdrop-filter: none;
+  color: var(--ink-3);
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* The reader is already inside the book: the "Start Reading" jump and the
+   scroll cue of the standalone edition have no job here. */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-cta,
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-dn {
+  display: none;
+}
+
+/* Volume Three ships without per-part photography, so the sidebar entries
+   give their whole width to the text. */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .np {
+  grid-template-columns: 1fr;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-figure {
+  margin: 32px 0 0;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-figure img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: 50% 68%;
+  border-radius: 6px;
+  background: var(--paper-2);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .cv-figure figcaption {
+  margin: 10px 0 0;
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+/* ---- Before You Read ---- */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .fm {
+  margin-top: 12px;
+  padding: 52px 0 8px;
+  border-top: 1px solid var(--rule);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .fm .wrap,
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .part-body .wrap {
+  max-width: none;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .fm-eye {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 16px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .fm-lead {
+  font-size: 19px;
+  line-height: 1.8;
+  color: var(--ink);
+  margin: 0 0 18px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .fm p {
+  margin: 0 0 1.05em;
+  line-height: 1.9;
+  color: var(--ink-2);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .fm-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  margin: 32px 0 0;
+  background: var(--rule-soft);
+  border: 1px solid var(--rule-soft);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .fm-card {
+  background: var(--paper);
+  padding: 22px 22px 16px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .fm-card h4 {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin: 0 0 8px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .fm-card p {
+  font-size: 14.5px;
+  line-height: 1.85;
+  color: var(--ink-2);
+  margin: 0;
+}
+
+/* ---- Part opener ---- */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .part {
+  padding: 56px 0 0;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .part-head {
+  text-align: center;
+  padding: 38px 0 30px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .part-kicker {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin: 0 0 14px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .part-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(1.85rem, 4vw, 2.5rem);
+  line-height: 1.16;
+  letter-spacing: -0.005em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .part-rule {
+  width: 52px;
+  height: 2px;
+  margin: 22px auto 18px;
+  background: var(--red);
+  opacity: 0.55;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .part-rule span {
+  display: none;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .part-sub {
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink-2);
+  margin: 0 0 10px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .part-tag {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  line-height: 1.9;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .part-cn {
+  font-size: 13.5px;
+  letter-spacing: 0.1em;
+  color: var(--ink-3);
+  margin: 14px 0 0;
+}
+
+/* ---- Part index ---- */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .part-index {
+  margin: 34px 0 6px;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .pi-row {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--rule-soft);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .pi-n {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: var(--red);
+  padding-top: 4px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .pi-t {
+  color: var(--ink-2);
+}
+
+/* ---- Chapter ---- */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .chap {
+  padding: 54px 0 0;
+  scroll-margin-top: 70px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-kicker {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-top .line {
+  flex: 1;
+  height: 1px;
+  background: var(--rule-soft);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-rt {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(1.45rem, 3vw, 1.95rem);
+  line-height: 1.24;
+  letter-spacing: -0.005em;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-body {
+  margin-top: 22px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-body p {
+  margin: 0 0 1.05em;
+  line-height: 1.95;
+}
+
+/* ---- Sections ---- */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec {
+  margin: 30px 0 0;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec-title {
+  margin: 0 0 14px;
+  font-family: var(--serif);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.55;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec-num {
+  display: inline-block;
+  min-width: 30px;
+  margin-right: 10px;
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: var(--red);
+  vertical-align: 1px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec-practice,
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec-reflect {
+  margin: 30px 0 0;
+  padding: 20px 22px 6px;
+  background: var(--paper-2);
+  border-left: 2px solid var(--red-soft);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec-practice .sec-title,
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec-reflect .sec-title {
+  font-size: 15.5px;
+}
+
+/* ---- Lists ---- */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-body ul,
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec ul {
+  list-style: none;
+  margin: 1.1em 0 1.5em;
+  padding: 0;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-body ul li,
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec ul li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 0.5em;
+  line-height: 1.9;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-body ul li::before,
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec ul li::before {
+  content: '';
+  position: absolute;
+  left: 3px;
+  top: 0.9em;
+  width: 7px;
+  height: 1px;
+  background: var(--red-soft);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-body ol,
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec ol {
+  list-style: none;
+  counter-reset: naval-n;
+  margin: 1.4em 0 1.6em;
+  padding: 0 0 0 26px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-body ol li,
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec ol li {
+  counter-increment: naval-n;
+  position: relative;
+  margin-bottom: 0.9em;
+  line-height: 1.85;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-body ol li::before,
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .sec ol li::before {
+  content: counter(naval-n, decimal-leading-zero);
+  position: absolute;
+  left: -26px;
+  top: 0.5em;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  color: var(--red);
+}
+
+/* ---- Key takeaways ---- */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .take {
+  margin: 34px 0 0;
+  padding: 20px 22px 10px;
+  border: 1px solid var(--rule);
+  background: var(--paper-2);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .take-k {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 12px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .take ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .take li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 9px;
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: var(--ink-2);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .take li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.85em;
+  width: 7px;
+  height: 1px;
+  background: var(--red-soft);
+}
+
+/* ---- Sources ---- */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .src {
+  margin: 40px 0 0;
+  padding: 16px 0 0;
+  border-top: 1px solid var(--rule);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .src-k {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin-bottom: 10px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .src-sub {
+  margin: 16px 0 6px;
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .src ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .src li {
+  position: relative;
+  padding-left: 14px;
+  margin-bottom: 7px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--ink-3);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .src li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.85em;
+  width: 5px;
+  height: 1px;
+  background: var(--rule);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .src em {
+  font-style: italic;
+  color: var(--ink-2);
+}
+
+/* ---- Part conclusion ---- */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .coda {
+  margin: 56px 0 0;
+  padding: 34px 0 0;
+  border-top: 1px solid var(--rule);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .coda .ch-kicker {
+  display: block;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .coda .ch-title {
+  text-align: center;
+  font-size: clamp(1.3rem, 2.6vw, 1.65rem);
+  font-style: italic;
+  font-weight: 500;
+  text-transform: none;
+  line-height: 1.4;
+  margin: 0 0 20px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .coda-body p {
+  margin: 0 0 1em;
+  line-height: 1.9;
+  color: var(--ink-2);
+}
+
+/* ---- Editorial note ---- */
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .endnote {
+  margin-top: 64px;
+  padding: 40px 0 24px;
+  border-top: 1px solid var(--rule);
+  text-align: center;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .endnote .foot-h {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 18px;
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .endnote p {
+  max-width: 540px;
+  margin: 0 auto 12px;
+  font-size: 13.5px;
+  line-height: 1.95;
+  color: var(--ink-3);
+}
+
+.reader-scope[data-book='the-mind-of-naval-ravikant'] .endnote .fine {
+  margin-top: 22px;
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+/* ---- Small screens ---- */
+@media (max-width: 720px) {
+  .reader-scope[data-book='the-mind-of-naval-ravikant'] .fm-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .reader-scope[data-book='the-mind-of-naval-ravikant'] .part-head {
+    padding: 30px 0 24px;
+    text-align: left;
+  }
+
+  .reader-scope[data-book='the-mind-of-naval-ravikant'] .part-rule {
+    margin-left: 0;
+  }
+
+  .reader-scope[data-book='the-mind-of-naval-ravikant'] .part-tag {
+    margin-left: 0;
+  }
+
+  .reader-scope[data-book='the-mind-of-naval-ravikant'] .ch-rt {
+    display: none;
+  }
+}
+
+

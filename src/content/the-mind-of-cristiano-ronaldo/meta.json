@@ -1,0 +1,491 @@
+{
+  "slug": "the-mind-of-cristiano-ronaldo",
+  "title": "The Mind of Cristiano Ronaldo",
+  "subtitle": "The Psychology of Excellence, Discipline, and Relentless Competition",
+  "description": "A study of Cristiano Ronaldo as a case in sustained excellence: how ambition becomes structure, discipline becomes a system, and competition, recovery, and reinvention keep a career at the top.",
+  "series": "The Thinking Lab Library",
+  "volume": "Volume Five",
+  "coverImage": "/book-assets/the-mind-of-cristiano-ronaldo/cover.jpg",
+  "coverAlt": "Cristiano Ronaldo",
+  "wordCount": 16414,
+  "chapterCount": 35,
+  "sectionCount": 63,
+  "readingMinutes": 73,
+  "openingCount": 0,
+  "closingCount": 0,
+  "parts": [
+    {
+      "id": "p1",
+      "number": "Part I",
+      "title": "The Architecture of Ambition",
+      "subtitle": "Ambition · Identity · Aspiration",
+      "tagline": "",
+      "image": "/book-assets/the-mind-of-cristiano-ronaldo/part-1.jpg",
+      "imagePosition": "50% 28%",
+      "wordCount": 1827,
+      "chapters": [
+        {
+          "id": "p1c1",
+          "title": "The Origins of Great Ambition",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Aspiration"
+            },
+            {
+              "no": "2.",
+              "title": "Commitment"
+            },
+            {
+              "no": "3.",
+              "title": "Persistence"
+            }
+          ]
+        },
+        {
+          "id": "p1c2",
+          "title": "The Courage to Leave Everything Behind",
+          "sections": []
+        },
+        {
+          "id": "p1c3",
+          "title": "The Desire to Be the Best",
+          "sections": []
+        },
+        {
+          "id": "p1c4",
+          "title": "Building an Identity Around Excellence",
+          "sections": []
+        },
+        {
+          "id": "p1c5",
+          "title": "The Psychology of Belief",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "number": "Part II",
+      "title": "The Discipline System",
+      "subtitle": "Discipline · Habits · Consistency",
+      "tagline": "",
+      "image": "/book-assets/the-mind-of-cristiano-ronaldo/part-2.jpg",
+      "imagePosition": "50% 25%",
+      "wordCount": 1822,
+      "chapters": [
+        {
+          "id": "p2c6",
+          "title": "The Power of Repetition",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Specificity"
+            },
+            {
+              "no": "2.",
+              "title": "Feedback"
+            },
+            {
+              "no": "3.",
+              "title": "Progressive Difficulty"
+            }
+          ]
+        },
+        {
+          "id": "p2c7",
+          "title": "Discipline Beyond Motivation",
+          "sections": []
+        },
+        {
+          "id": "p2c8",
+          "title": "The Daily Standards of Excellence",
+          "sections": []
+        },
+        {
+          "id": "p2c9",
+          "title": "Sacrifice and Delayed Gratification",
+          "sections": []
+        },
+        {
+          "id": "p2c10",
+          "title": "Turning Discipline into a System",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Clear Objectives"
+            },
+            {
+              "no": "2.",
+              "title": "Repeatable Routines"
+            },
+            {
+              "no": "3.",
+              "title": "Environmental Design"
+            },
+            {
+              "no": "4.",
+              "title": "Measurement"
+            },
+            {
+              "no": "5.",
+              "title": "Adjustment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "number": "Part III",
+      "title": "The Competitive Mind",
+      "subtitle": "Competition · Confidence · Performance Under Pressure",
+      "tagline": "",
+      "image": "/book-assets/the-mind-of-cristiano-ronaldo/part-3.jpg",
+      "imagePosition": "40% 35%",
+      "wordCount": 1997,
+      "chapters": [
+        {
+          "id": "p3c11",
+          "title": "The Psychology of Winning",
+          "sections": []
+        },
+        {
+          "id": "p3c12",
+          "title": "Rivalry as a Source of Growth",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Benchmarking"
+            },
+            {
+              "no": "2.",
+              "title": "Pressure to Adapt"
+            },
+            {
+              "no": "3.",
+              "title": "Expanded Expectations"
+            }
+          ]
+        },
+        {
+          "id": "p3c13",
+          "title": "Confidence Under Pressure",
+          "sections": []
+        },
+        {
+          "id": "p3c14",
+          "title": "The Relationship with Failure",
+          "sections": []
+        },
+        {
+          "id": "p3c15",
+          "title": "The Hunger to Keep Winning",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "number": "Part IV",
+      "title": "The Pursuit of Mastery",
+      "subtitle": "Mastery · Learning · Adaptation",
+      "tagline": "",
+      "image": "/book-assets/the-mind-of-cristiano-ronaldo/part-4.jpg",
+      "imagePosition": "62% 45%",
+      "wordCount": 1933,
+      "chapters": [
+        {
+          "id": "p4c16",
+          "title": "From Raw Talent to Refined Skill",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Exploration"
+            },
+            {
+              "no": "2.",
+              "title": "Refinement"
+            },
+            {
+              "no": "3.",
+              "title": "Integration"
+            }
+          ]
+        },
+        {
+          "id": "p4c17",
+          "title": "Learning from the Best",
+          "sections": []
+        },
+        {
+          "id": "p4c18",
+          "title": "The Art of Adaptation",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Recognize Changing Conditions"
+            },
+            {
+              "no": "2.",
+              "title": "Preserve Core Strengths"
+            },
+            {
+              "no": "3.",
+              "title": "Develop New Capabilities"
+            }
+          ]
+        },
+        {
+          "id": "p4c19",
+          "title": "Feedback and Self-Correction",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Observation"
+            },
+            {
+              "no": "2.",
+              "title": "Diagnosis"
+            },
+            {
+              "no": "3.",
+              "title": "Adjustment"
+            },
+            {
+              "no": "4.",
+              "title": "Evaluation"
+            }
+          ]
+        },
+        {
+          "id": "p4c20",
+          "title": "The Pursuit of Perfection",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "number": "Part V",
+      "title": "The Psychology of Resilience",
+      "subtitle": "Resilience · Adversity · Emotional Control",
+      "tagline": "",
+      "image": "/book-assets/the-mind-of-cristiano-ronaldo/part-5.jpg",
+      "imagePosition": "38% 55%",
+      "wordCount": 2224,
+      "chapters": [
+        {
+          "id": "p5c21",
+          "title": "The Cost of the Journey",
+          "sections": []
+        },
+        {
+          "id": "p5c22",
+          "title": "Facing Criticism and Public Judgment",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Constructive Feedback"
+            },
+            {
+              "no": "2.",
+              "title": "Emotional Judgment"
+            },
+            {
+              "no": "3.",
+              "title": "Personal Attacks"
+            }
+          ]
+        },
+        {
+          "id": "p5c23",
+          "title": "Emotional Control in High-Stakes Moments",
+          "sections": []
+        },
+        {
+          "id": "p5c24",
+          "title": "Recovering from Setbacks",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Acknowledge the Setback"
+            },
+            {
+              "no": "2.",
+              "title": "Separate the Event from Your Identity"
+            },
+            {
+              "no": "3.",
+              "title": "Identify What Can Be Changed"
+            },
+            {
+              "no": "4.",
+              "title": "Rebuild Through Action"
+            }
+          ]
+        },
+        {
+          "id": "p5c25",
+          "title": "The Mental Strength to Continue",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "number": "Part VI",
+      "title": "Leadership, Influence & Identity",
+      "subtitle": "Leadership · Teamwork · Influence · Identity",
+      "tagline": "",
+      "image": "/book-assets/the-mind-of-cristiano-ronaldo/part-6.jpg",
+      "imagePosition": "55% 42%",
+      "wordCount": 2024,
+      "chapters": [
+        {
+          "id": "p6c26",
+          "title": "Leading by Example",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Behavioral Modeling"
+            },
+            {
+              "no": "2.",
+              "title": "Norm Formation"
+            },
+            {
+              "no": "3.",
+              "title": "Credibility"
+            }
+          ]
+        },
+        {
+          "id": "p6c27",
+          "title": "The Psychology of Team Performance",
+          "sections": []
+        },
+        {
+          "id": "p6c28",
+          "title": "The Captain's Responsibility",
+          "sections": []
+        },
+        {
+          "id": "p6c29",
+          "title": "The Making of a Global Brand",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Performance"
+            },
+            {
+              "no": "2.",
+              "title": "Consistent Identity"
+            },
+            {
+              "no": "3.",
+              "title": "Global Visibility"
+            },
+            {
+              "no": "4.",
+              "title": "Commercial Partnerships"
+            },
+            {
+              "no": "5.",
+              "title": "Business Expansion"
+            }
+          ]
+        },
+        {
+          "id": "p6c30",
+          "title": "Beyond Football: Identity and Purpose",
+          "sections": []
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "number": "Part VII",
+      "title": "The Science of Longevity",
+      "subtitle": "Longevity · Recovery · Reinvention · Sustainability",
+      "tagline": "",
+      "image": "/book-assets/the-mind-of-cristiano-ronaldo/part-7.jpg",
+      "imagePosition": "52% 25%",
+      "wordCount": 2270,
+      "chapters": [
+        {
+          "id": "p7c31",
+          "title": "The Challenge of Staying at the Top",
+          "sections": []
+        },
+        {
+          "id": "p7c32",
+          "title": "The Body as a Performance System",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Strength and Conditioning"
+            },
+            {
+              "no": "2.",
+              "title": "Aerobic Fitness"
+            },
+            {
+              "no": "3.",
+              "title": "Nutrition"
+            },
+            {
+              "no": "4.",
+              "title": "Sleep"
+            },
+            {
+              "no": "5.",
+              "title": "Monitoring"
+            }
+          ]
+        },
+        {
+          "id": "p7c33",
+          "title": "Recovery as a Competitive Advantage",
+          "sections": []
+        },
+        {
+          "id": "p7c34",
+          "title": "Reinventing the Athlete",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Recognizing the Need for Change"
+            },
+            {
+              "no": "2.",
+              "title": "Transferring Existing Strengths"
+            },
+            {
+              "no": "3.",
+              "title": "Developing New Methods"
+            }
+          ]
+        },
+        {
+          "id": "p7c35",
+          "title": "The Economics of Longevity",
+          "sections": [
+            {
+              "no": "1.",
+              "title": "Career Capital"
+            },
+            {
+              "no": "2.",
+              "title": "Reputation Capital"
+            },
+            {
+              "no": "3.",
+              "title": "Transferable Assets"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

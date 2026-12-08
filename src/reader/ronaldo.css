@@ -1,0 +1,66 @@
+/* Volume Five — The Mind of Cristiano Ronaldo.
+   Each part opens with a real photograph and closes with four review sections
+   folded into one panel. Only those pieces need scoped rules; everything else
+   reuses book.css unchanged. */
+
+/* Part photograph sits between the subtitle and the first chapter. */
+.reader-scope[data-book='the-mind-of-cristiano-ronaldo'] .part .pimg {
+  margin: 20px 0 0;
+}
+
+/* Part openers run from the photograph straight into the first chapter. */
+.reader-scope[data-book='the-mind-of-cristiano-ronaldo'] .part .psub {
+  margin-bottom: 0;
+}
+
+/* The closing panel is a workbook: a long kicker, four sub-sections, and
+   numbered exercises. Give the sub-headings a quiet label treatment so they
+   separate blocks without competing with the chapters. */
+.reader-scope[data-book='the-mind-of-cristiano-ronaldo'] .reflect .k {
+  font-size: 9.5px;
+  letter-spacing: 0.18em;
+  line-height: 1.7;
+}
+
+/* The shared `.open h3` display style would also swallow the numbered
+   conclusion headings; keep them in the same small-caps rhythm as chapters. */
+.reader-scope[data-book='the-mind-of-cristiano-ronaldo'] .open h3.h3 {
+  margin: 30px 0 14px;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.8;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+/* The shared list puts its counters 26px left of the text box; inside the
+   panel's 24px padding that pushes them onto the border. Nudge the list in. */
+.reader-scope[data-book='the-mind-of-cristiano-ronaldo'] .reflect .ol {
+  margin-left: 12px;
+}
+
+.reader-scope[data-book='the-mind-of-cristiano-ronaldo'] .reflect .rh {
+  margin: 30px 0 10px;
+  color: var(--red);
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.reader-scope[data-book='the-mind-of-cristiano-ronaldo'] .reflect .lbl {
+  margin: 1.25em 0 0.4em;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+/* Exercise steps ("Step 1 — …") read as list leads, not pull-quotes. */
+.reader-scope[data-book='the-mind-of-cristiano-ronaldo'] .reflect .lbl + p.tx {
+  margin-top: 0;
+}
