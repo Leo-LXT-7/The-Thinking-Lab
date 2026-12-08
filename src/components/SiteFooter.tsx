@@ -22,11 +22,6 @@ export default function SiteFooter() {
           <Link to="/library">Library</Link>
           <Link to="/wisdom">Wisdom</Link>
           <Link to="/resources">Resources</Link>
-          {books.map((book) => (
-            <Link key={book.slug} to={`/book/${book.slug}`}>
-              {book.title}
-            </Link>
-          ))}
         </div>
 
         <div className="footer-col">
