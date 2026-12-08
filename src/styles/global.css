@@ -2387,21 +2387,17 @@ button {
 .resource-icon img {
   width: auto;
   height: auto;
-  max-width: 40px;
-  max-height: 40px;
+  max-width: 36px;
+  max-height: 36px;
+  border-radius: 4px;
   object-fit: contain;
 }
 
-.resource-icon.is-book {
-  width: 58px;
-  height: 78px;
-  padding: 3px;
-}
-
+/* The cover keeps its portrait proportions inside the same 56px frame. */
 .resource-icon.is-book img {
-  max-width: 50px;
-  max-height: 70px;
-  box-shadow: 0 1px 2px rgba(35, 32, 27, 0.12);
+  max-width: 34px;
+  max-height: 50px;
+  border-radius: 2px;
 }
 
 .resource-copy {
@@ -2440,21 +2436,22 @@ button {
   line-height: 1.55;
 }
 
-/* The book closes the set: one wide plate instead of a ragged empty cell. */
+/* The book closes the set: one wide plate that keeps the grid's left edge. */
 .resource-card:last-child {
   grid-column: 1 / -1;
   min-height: 160px;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   background: var(--paper-2);
 }
 
 .resource-card:last-child .resource-copy {
-  max-width: 440px;
+  flex: 1 1 auto;
+  max-width: 700px;
 }
 
 .resource-card:last-child .resource-description {
-  max-width: 44ch;
+  max-width: 640px;
 }
 
 /* ---------- Words of Wisdom ---------- */
@@ -2722,9 +2719,14 @@ button {
     height: 50px;
   }
 
-  .resource-icon.is-book {
-    width: 52px;
-    height: 70px;
+  .resource-icon img {
+    max-width: 32px;
+    max-height: 32px;
+  }
+
+  .resource-icon.is-book img {
+    max-width: 30px;
+    max-height: 44px;
   }
 
   .resource-name {
@@ -2854,5 +2856,25 @@ button {
     display: flex;
     width: max-content;
     margin: 44px auto 10px;
+  }
+}
+
+/* Phones: fade the last visible portrait so the row reads as scrollable.
+   The trailing padding keeps the final card from being clipped at full scroll. */
+@media (max-width: 640px) {
+  .wisdom-people {
+    padding-right: 32px;
+    -webkit-mask-image: linear-gradient(
+      to right,
+      #000 0,
+      #000 calc(100% - 32px),
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to right,
+      #000 0,
+      #000 calc(100% - 32px),
+      transparent 100%
+    );
   }
 }
