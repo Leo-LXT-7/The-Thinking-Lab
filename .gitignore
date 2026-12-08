@@ -6,13 +6,14 @@ dist/
 .DS_Store
 Thumbs.db
 
-# local tooling and build logs
-.tools/
+# logs
 *.log
 
-# generated / verification artifacts
+# local tooling
+.tools/
+
+# delivery evidence and generated exports
 delivery-check/
-delivery-screenshots/
 markdown/
 Resources-GPT-Review/
 Resources-GPT-Review.zip
