@@ -1,174 +1,154 @@
 # The Thinking Lab
 
-Phase 1 foundation of The Thinking Lab — a digital learning platform built around the
-idea *learn how great thinkers think*.
+**Learn How Great Thinkers Think.**
 
-The first product is **The Mind of Elon Musk**: six parts, 39 chapters, 61 sections, and
-seven illustrations. The second volume, **The Mind of Steve Jobs**, adds five parts,
-18 chapters, and a conclusion. Each original self-contained reading edition is preserved at
-the repository root (`The-Mind-of-Elon-Musk.html`, `The-Mind-of-Steve-Jobs.html`); the
-platform renders the same books through a reusable library, detail page, and reader.
+A digital reading platform about *how* remarkable people reason, decide, and
+solve problems — not just what they achieved. Five volumes, roughly 112,000
+words, free to read with no account.
+
+**Live:** https://the-thinking-lab.pages.dev
+
+## The idea
+
+Most writing about successful people stops at biography: what happened, in order.
+This platform starts one layer down and asks what was actually going on in the
+thinking — the models, the trade-offs, the habits of attention — and then gives
+you something to practice.
+
+Each volume is a self-contained reading edition, published in an immersive
+reader that keeps the feel of a paper book: serif type, warm paper, hairlines,
+no clutter.
+
+## The library
+
+| Volume | Book | Parts | Chapters | Words | Reading time |
+| --- | --- | --- | --- | --- | --- |
+| One | The Mind of Elon Musk | 6 | 39 | 22,202 | 99 min |
+| Two | The Mind of Steve Jobs | 5 | 18 | 20,104 | 89 min |
+| Three | The Mind of Naval Ravikant | 6 | 24 | 26,795 | 119 min |
+| Four | The Mind of Charlie Munger | 5 | 20 | 25,070 | 111 min |
+| Five | The Mind of Cristiano Ronaldo | 7 | 35 | 16,414 | 73 min |
+
+## What you can do
+
+- **Home** — the brand statement and the shelf of five volumes.
+- **Library** — every volume with title, subject, length, and reading time.
+- **Book detail** — cover, description, the three themes the book works through,
+  chapter list with deep links, and a Start / Continue / Read again button.
+- **Reader** — one continuous document per book: part and chapter navigation,
+  progress that survives a refresh, resume where you stopped, day and night
+  themes, mobile contents drawer, back to top.
+- **Wisdom** — five figures, each with bilingual quotes, an attributed source,
+  and a copy button per quote.
+- **Resources** — seven hand-picked English-learning tools, each linked straight
+  to its official product page.
 
 ## Stack
 
-- React 19 + TypeScript
-- Vite 8
-- React Router 7
-- No backend, database, authentication, or paid services
+React 19 · TypeScript (strict) · Vite 8 · React Router 7 · plain CSS.
 
-Reading progress and reader theme live in `localStorage`.
+No backend, database, authentication, or paid service. Reading progress and the
+reader theme live in `localStorage`; feedback posts to a hosted form endpoint.
 
-## Getting started
+## Run it locally
 
-Requires Node 22+ and npm.
+Requires **Node 22+** and npm.
 
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm run build      # type-check and production build
-npm run preview    # serve the production build
+npm run build      # type-check and build to dist/
+npm run preview    # serve the production build on 4173
 ```
 
-Both servers listen on the local network. To read on a phone, connect it to the same
-Wi-Fi and open the Network URL Vite prints (for example `http://192.168.1.11:4173` for
-the preview or `http://192.168.1.11:5173` for the dev server). The address can change
-with the network; the printed Network URL is always current.
+Both servers listen on the local network, so a phone on the same Wi-Fi can open
+the Network URL Vite prints. That address changes with the network; the printed
+one is always current.
 
-## Scripts
+`npm run build` runs `tsc --noEmit` first, so a type error fails the build rather
+than shipping.
 
-| Script | Purpose |
-| --- | --- |
-| `npm run dev` | Local development server |
-| `npm run build` | Type-check and build to `dist/` |
-| `npm run preview` | Preview the production build |
-| `npm run extract:book` | Rebuild the content layer from the original HTML |
-| `npm run check:content` | Assert every word of the original book is preserved |
-| `npm run verify:ui` | Browser checks and screenshots (needs `npm run preview` running) |
-
-`verify:ui` uses the local Chrome installation and writes screenshots to `.screenshots/`.
-
-## Project structure
+## Project layout
 
 ```text
 src/
-  components/          Shared platform chrome, the book cover object, the feedback button
-  config/site.ts       Feedback endpoint keys (empty = preview mode)
+  components/        Platform chrome, book cover, feedback button
+  config/site.ts     Feedback form keys
   content/
-    books.ts           Book discovery and reader content assembly
-    bookExtras.ts      Hand-written detail-page copy, keyed by slug
-    the-mind-of-elon-musk/
-      meta.json        Title, description, parts, chapters, sections, stats
-      cover.html       Book opening, extracted from the original
-      parts/p1..p6.html
-      end.html         Final reflection, sources, colophon
-  lib/
-    progress.ts        Reading progress and reading-time helpers
-    usePageTitle.ts
-  pages/               Home, Library, Book detail, Reader, 404
-  reader/book.css      Original paper-edition styles, scoped to .reader-scope
-  reader/naval.css     Hand-written styles for the reading-system edition,
-                       scoped by .reader-scope[data-book=…]
-  styles/              Platform design system and reader chrome additions
-public/book-assets/    Extracted book images
-scripts/               Extraction, content integrity, and browser verification
+    books.ts         Book discovery (glob import) and volume ordering
+    bookExtras.ts    Book detail copy, keyed by slug
+    shelfProfiles.ts Home shelf copy, keyed by slug
+    wisdom.ts        People, quotes, sources
+    resources.ts     The seven resources
+    <slug>/          Generated: meta.json, cover, parts, end
+  lib/               Reading progress and title helpers
+  pages/             Home, Library, Book, Reader, Wisdom, Resources, 404
+  reader/            Reader styles; one hand-written sheet per special edition
+  styles/            Design tokens and platform CSS
+public/
+  book-assets/       Extracted book imagery
+  resource-assets/   Resource icons
+  _redirects         SPA fallback for static hosting
+scripts/             Extraction, content integrity, browser verification
 ```
 
-## Content pipeline
+## How content works
 
-The published HTML is the source of truth for the book text. The extraction script:
+The self-contained HTML files at the repository root are the source of truth.
+A build-time script (`scripts/extract-book.mjs`) reads each one, splits it into a
+cover, its parts, and closing notes, extracts the images, and writes
+`src/content/<slug>/meta.json` plus the HTML fragments the reader assembles.
 
-1. Reads the `<main>` content from the book's source HTML.
-2. Splits it into the cover, the numbered parts (plus any conclusion), and end notes.
-3. Extracts and deduplicates the embedded images into `public/book-assets/`.
-4. Builds `meta.json` (parts, chapters, sections, word counts, reading time).
-5. With `--css`, copies the original reader CSS scoped to `.reader-scope`.
+Four markup families are supported, declared per book in `scripts/books.mjs`:
+the original paper edition, the reading-system edition, the compiled single-file
+edition, and the workbook edition. Two of them get their own hand-written
+stylesheet (`src/reader/naval.css`, `ronaldo.css`); the rest reuse the shared
+`book.css`.
 
-Each entry in `scripts/books.mjs` declares a `structure`. The default, `paper`, is the
-`<div class="col">` / `.part` / `.ch` markup of Volumes One and Two. Volume Three uses
-`v2`: it writes straight into `<main>`, keeps an in-body contents page (dropped, because
-the reader sidebar replaces it), closes every part with its own conclusion, and puts the
-editorial note in a `<footer>` inside `<main>`. Each part opens with an unnumbered
-introduction chapter, so the manifest counts 24 numbered chapters; the edition also ships
-without per-part photography.
+Nothing generated is edited by hand. Change the source HTML, re-run extraction,
+then run `npm run check:content` — it asserts every word of the original is still
+present.
 
-Run it per book:
+## Adding a volume
 
-```bash
-npm run extract:book                                  # the first book (Elon Musk)
-npm run extract:book -- the-mind-of-steve-jobs        # a specific book
-npm run extract:book -- the-mind-of-steve-jobs --css  # also regenerate the shared reader CSS
-```
+1. Drop `The-Mind-of-<Name>.html` at the repository root (ASCII kebab-case).
+2. Register it in `scripts/books.mjs` with its volume label and markup family.
+3. Run `npm run extract:book -- the-mind-of-<name>`.
+4. Add the shelf line in `src/content/shelfProfiles.ts` and the detail copy in
+   `src/content/bookExtras.ts`.
+5. `npm run build`, then check Library, the detail page, and the reader.
 
-`src/reader/book.css` is shared by every paper-edition volume and generated from the
-reference book, so only pass `--css` when that reference design changes. `v2` books are
-refused by `--css`; their look lives in a hand-written sheet (`src/reader/naval.css`)
-scoped by the reader's `data-book` attribute, which re-dresses the edition's own section
-vocabulary (`.part-head`, `.chap`, `.sec`, `.take`, `.src`, `.coda`) in the platform's
-paper tokens.
+Routes and navigation are generated from the content folder, so no page file
+needs editing.
 
-`npm run check:content` compares the normalized text of the extracted fragments with the
-original body for every extracted book and must pass before content changes ship.
+## Deployment
 
-## Adding another book
+Hosted on Cloudflare Pages, connected to `main` on GitHub. Every push builds and
+publishes.
 
-The self-contained source HTML lives at the repository root as
-`The-Mind-of-<Name>.html` (ASCII kebab-case; `The-Mind-of-Elon-Musk.html`,
-`The-Mind-of-Steve-Jobs.html`, `The-Mind-of-Naval-Ravikant.html`). The extraction scripts
-read that path directly, so keep the name in ASCII.
+| Setting | Value |
+| --- | --- |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+| Environment variable | `NODE_VERSION=22` |
 
-1. Register the book in `scripts/books.mjs` (source file, volume label, and `structure`:
-   `paper` or `v2`) and run `npm run extract:book -- <slug>`.
-2. Add a folder under `src/content/` named after the book slug with:
-   - `meta.json` following the shape of the existing file
-   - `cover.html`, `end.html`, and `parts/p1.html`, `p2.html`, …
-3. Put its images under `public/book-assets/<slug>/`.
-4. The registry in `src/content/books.ts` discovers the folder automatically via
-   `import.meta.glob`, sorts the shelf by volume label, and the reader assembles
-   fragments from `meta.json` part IDs.
+`public/_redirects` rewrites unknown paths to `index.html`, which is what makes
+direct links to `/library` or `/read/:slug` work. Removing it breaks refresh on
+every route except the home page.
 
-The reader, routes, and book detail page pick up a new folder automatically. Home and
-Library iterate every live volume, so a new book needs no storefront edit; planned
-volumes are placeholders, clearly labelled, and come from `upcomingVolumes` in
-`src/content/books.ts`.
+## Boundaries
 
-## Reader
+- No accounts, payments, or sync. Progress is per browser and per device.
+- The feedback form is wired to Web3Forms but has no access key configured yet,
+  so it currently validates and reports that it is not connected rather than
+  faking a send. Adding `feedback.accessKey` in `src/config/site.ts` turns it on.
+- Planned modules — My Learning, Think & Practice, AI Coach — are not built and
+  are not described as available anywhere in the product.
 
-The reader keeps the original paper-edition design and adds:
+## Assets and rights
 
-- Fixed reading progress bar, saved locally
-- Furthest-point progress (scrolling back does not erase it)
-- Continue reading / resume position on the book detail page
-- Part-level table of contents that expands to the active part's chapters
-- Night mode, mobile contents drawer, back to top
-
-The reader route is `/read/the-mind-of-elon-musk`; part and chapter anchors are stable.
-
-## Not in Phase 1
-
-Accounts, membership, payments, quizzes, community features, analytics, AI Coach, a CMS,
-and any backend infrastructure are deliberately out of scope. The platform labels them as
-in development or planned rather than pretending they exist.
-
-## Feedback form
-
-A floating **Feedback** button sits on every platform page (Home, Library, book detail) and
-opens a short form. Messages are posted to a hosted [Web3Forms](https://web3forms.com)
-endpoint, so the site stays static and stores nothing itself. The immersive reader has no
-feedback entry by design.
-
-To connect it:
-
-1. Create a form at Web3Forms and copy its access key.
-2. Put the key in `src/config/site.ts` → `feedback.accessKey`.
-3. Optional: add a Cloudflare Turnstile site key to `feedback.turnstileSiteKey`. The widget
-   is loaded on demand and its token is forwarded as `cf-turnstile-response`.
-
-Until an access key is present the form runs in preview mode: it validates the message, then
-says the form is not connected instead of pretending to send.
-
-## Original assets
-
-`The-Mind-of-Elon-Musk.html` and `The-Mind-of-Elon-Musk.docx` are never modified by the
-app or the extraction script. The DOCX remains the manuscript source; the HTML remains the
-published text used for Phase 1.
-
+Book text and imagery were produced for this project; the original standalone
+HTML editions remain unmodified at the repository root and are the editorial
+source. Wisdom quotes carry their source and a verification status in
+`src/content/wisdom.ts`. Resource names and icons belong to their respective
+owners and are used to link to their official pages.

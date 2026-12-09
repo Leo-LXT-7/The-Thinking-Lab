@@ -1,175 +1,243 @@
 # AGENTS.md — The Thinking Lab
 
-Long-term project memory. Read this file first in every session, then `HANDOFF.md`.
-Keep this file durable: record decisions and constraints, not task logs or session progress.
-Session state belongs in `HANDOFF.md`.
+Highest-priority rule file for this repository. Read it before touching code.
+It records durable decisions and constraints, not task logs. When a request
+conflicts with a rule here, say so instead of silently breaking the contract.
 
 ## Product
 
-- **Brand:** The Thinking Lab
+- **What:** an English-language digital reading platform about how great thinkers
+  reason, decide, and solve problems.
 - **Slogan:** Learn How Great Thinkers Think.
-- **What it is:** An English-language digital learning platform that helps people understand how great thinkers reason, decide, solve problems, and approach the world.
-- **Core promise:** Do not just read about great thinkers. Understand and practice their ways of thinking.
-- **Audience:** Curious professionals, lifelong learners, entrepreneurs, and people interested in technology, business, and intellectual development.
-- **Long-term product surfaces:** digital books, interactive reading, structured learning, thinking exercises, knowledge assessments, and AI-powered learning assistance.
+- **Audience:** curious professionals, lifelong learners, entrepreneurs, English learners.
+- **Shape:** static single-page app. No backend, database, accounts, payments, CMS, or API.
+- **State:** five volumes live, roughly 112,000 words, free and accountless to read.
 
 ## Roadmap
 
-Long-term modules:
+Directional, not committed. Do not build any of these without explicit approval.
 
 | Module | Purpose | Status |
 | --- | --- | --- |
-| A. Home | Brand introduction, featured content, discovery, navigation | Live (Phase 1) |
-| B. Library | Collection of digital books about great thinkers | Live (Phase 1), three volumes |
-| C. Reader | Immersive reading, TOC, progress, typography, themes, responsive | Live (Phase 1) |
-| D. My Learning | Reading history, bookmarks, notes, learning progress | Not started |
-| E. Think & Practice | Quizzes, thinking exercises, challenges, review | Not started |
-| F. AI Coach | AI learning assistant for concepts, discussion, application | Not started |
-| G. User & Business Infrastructure | Accounts, membership, paid content, payments, analytics | Not started |
+| Home | Brand statement and shelf | Live |
+| Library | Five volumes with metadata | Live |
+| Reader | Immersive reading, TOC, progress, themes | Live |
+| Wisdom | Five figures, bilingual quotes, sources | Live |
+| Resources | Seven curated English-learning tools | Live |
+| My Learning | Reading history, bookmarks, notes | Not started |
+| Think & Practice | Quizzes, exercises, review | Not started |
+| AI Coach | AI learning assistant | Not started |
+| Accounts & payments | Membership, paid content, analytics | Not started |
 
-Current products: **The Mind of Elon Musk** (Volume One; six Parts, 39 chapters, 61
-sections), **The Mind of Steve Jobs** (Volume Two; five Parts, 18 chapters, plus a
-conclusion), and **The Mind of Naval Ravikant** (Volume Three; six Parts, 24 numbered
-chapters, one conclusion per Part). Planned volumes (not committed dates): Charlie Munger.
+## Live deployment
 
-Delivery phases (working sequence, not release commitments):
+| Item | Value |
+| --- | --- |
+| Site | https://the-thinking-lab.pages.dev |
+| Repo | `git@github.com:Leo-LXT-7/The-Thinking-Lab.git` |
+| Branch | `main` — every push triggers a production build |
+| Host | Cloudflare Pages, project `the-thinking-lab` |
+| Build command | `npm run build` |
+| Output directory | `dist` |
+| Env var | `NODE_VERSION=22` |
 
-1. **Phase 1 — Product Foundation (complete, pending wrap-up):** one polished book, Home, Library, book detail, immersive reader, navigation, responsive layouts, local reading progress.
-2. **Phase 2 — Learning Experience (not started; scope needs approval):** My Learning and Think & Practice.
-3. **Phase 3 — Growth and Intelligence (later):** AI Coach, accounts, membership/payments, analytics.
+`public/_redirects` contains `/* /index.html 200`. It is what stops deep links
+(`/library`, `/read/:slug`) from 404-ing on refresh. Never delete it, and confirm
+it still lands in `dist/_redirects` after a build.
 
-## Current phase and priorities
+## Stack (fixed)
 
-- **Phase 1 — Product Foundation: complete and verified** (as of 2026-11-30): homepage, Library, book detail, reader, navigation, responsive layouts, local reading progress, content extraction pipeline, browser verification.
-- **Current priority:** keep the build and verification green; prepare Phase 1 for real-user review; decide Phase 2 scope before building new modules.
-- **Next candidates (not approved yet):** My Learning (local bookmarks/notes/history) or Think & Practice (chapter quizzes). Do not start a new module without product direction.
-- Development principle: **speed to market**. Build first, improve later. Prefer working software, simple architecture, real feedback, and incremental change over speculative perfection.
+React 19.3 · TypeScript 7 (strict, `noUnusedLocals`, `noUnusedParameters`) ·
+Vite 8.4 · React Router 7.18 · plain CSS with custom properties · localStorage ·
+Web3Forms · playwright-core + local Chrome.
 
-## Tech stack
+Node 22+ is required (Vite 8 needs 20.19+ or 22.12+).
 
-- React 19 + TypeScript (strict) + Vite 8 + React Router 7.
-- Plain CSS, no UI framework, no CSS preprocessor, no state library.
-- Persistence is `localStorage` only. No backend, database, authentication, or API in Phase 1.
-- Node scripts for content extraction and browser verification (`playwright-core` + local Chrome).
-- Package scripts:
-  - `npm run dev` — Vite dev server (port 5173)
-  - `npm run build` — `tsc --noEmit && vite build`
-  - `npm run preview` — production preview (verify expects `127.0.0.1:4173`)
-  - `npm run extract:book` — regenerate the content layer from the source HTML
-  - `npm run check:content` — assert extracted text matches the source exactly
-  - `npm run verify:ui` — browser checks and screenshots against the preview server
-- Verification: `npm run verify:ui` runs `scripts/verify.mjs`; it auto-detects a local
-  Chrome or Edge install and requires the preview server on port 4173.
-- Content extraction: `npm run extract:book` reads the root source HTML of the first book
-  and regenerates `src/content/...`, `public/book-assets/...`. Run
-  `npm run extract:book -- <slug>` for a specific book; add `--css` only when the
-  paper-edition reference design itself changes, because `src/reader/book.css` is shared.
-  Books registered with `structure: 'v2'` (Volume Three) take a separate code path and
-  refuse `--css`; their styling is hand-written in `src/reader/naval.css`.
-  The original files are never modified.
+Do not introduce a UI framework, CSS preprocessor, state manager, CSS-in-JS,
+component library, or a second bundler.
 
-## Architecture
+## Commands
 
-### Routes
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Dev server, port 5173, LAN-visible |
+| `npm run build` | `tsc --noEmit && vite build` → `dist/` |
+| `npm run preview` | Production preview, port 4173 |
+| `npm run extract:book` | Regenerate the content layer from the source HTML |
+| `npm run check:content` | Assert extracted text matches the source exactly |
+| `npm run verify:ui` | Browser checks + screenshots; needs preview on 4173 |
 
-- `/` — Home (`PlatformLayout` chrome)
-- `/library` — Library
-- `/book/:slug` — Book detail
-- `/read/:slug` — Immersive reader (no platform header/footer)
-- `*` — 404
+`npm run extract:book -- <slug>` targets one book. Add `--css` only when the
+shared paper reference design itself changes; `v2` books refuse `--css`.
 
-### Content layer
+## Routes
 
-- `src/content/<slug>/meta.json` — the book manifest: metadata, parts, chapters, section titles. Drives Home, Library, Book, and reader sidebar.
-- `src/content/<slug>/parts/pN.html` — raw book HTML, one file per Part, concatenated and injected by the reader.
-- `src/content/<slug>/cover.html` and `end.html` — opening and closing fragments.
-- `public/book-assets/<slug>/` — cover and part images.
-- `src/content/books.ts` — discovers book manifests via Vite glob imports; exposes `books` and `getBook(slug)`.
-- `src/content/bookExtras.ts` — hand-written detail-page copy (intro, three themes, start
-  paragraph) keyed by slug. Lives outside `src/content/<slug>/` because extraction owns
-  that folder; the detail page hides any section a book does not define.
-- `src/content/readerContent.ts` — reader-only glob imports for cover, Parts, and end fragments; exposes `getReaderHtml(book)`. Imported only by the lazy-loaded reader route, so book text is not part of the storefront bundle.
-- `src/reader/book.css` — **generated** scoped copy of the original book styles. Do not hand-edit; regenerate from the source HTML.
-- `src/reader/naval.css` — hand-written styles for the `v2` edition, scoped by
-  `.reader-scope[data-book="the-mind-of-naval-ravikant"]`. It maps the edition's own
-  vocabulary (`.part-head`, `.chap`, `.sec`, `.take`, `.src`, `.coda`) onto the platform's
-  paper tokens; base typography still comes from `book.css`. Edit this file directly —
-  the extractor never writes it.
-- `src/styles/global.css` — platform design tokens and all platform-page styles.
-- `src/styles/reader-ui.css` — reader chrome layered on top of the generated book styles.
+| Route | Page | Notes |
+| --- | --- | --- |
+| `/` | `HomePage` | Platform chrome |
+| `/library` | `LibraryPage` | All five volumes |
+| `/book/:slug` | `BookPage` | Cover, stats, contents, start/continue |
+| `/read/:slug` | `ReaderPage` | Lazy-loaded, no platform header/footer |
+| `/wisdom` | `WisdomPage` | Five people, bilingual quotes, COPY buttons |
+| `/resources` | `ResourcesPage` | Seven external resources, whole-card links |
+| `*` | `NotFoundPage` | |
 
-The original `The-Mind-of-Elon-Musk.html` is the authoritative source for book content. Prefer editing it and re-running extraction over hand-editing generated files, otherwise regeneration will overwrite changes.
+`slug` is the full content folder name, e.g. `the-mind-of-steve-jobs`.
 
-### Reader
+## Repository layout
 
-- The reader route is lazy-loaded (`React.lazy` + `Suspense`) so the storefront does not download the book text or reader CSS until a reader enters the book.
-- Single long page per book: cover, every Part, and the closing block, all in one document.
-- TOC sidebar tracks the active Part from scroll position and expands its chapters; mobile uses a drawer.
-- Deep links use `#<part-id>` / `#<chapter-id>`.
-- Reading progress is stored at `ttl:progress:<slug>` as `{ percent, partId, partTitle, updatedAt }`; `percent` is the furthest point reached, so scrolling back cannot erase completion. Resume restores by percentage.
-- The reader top bar links to the book detail page; on phones it shows the book title, on wider screens it shows the platform and book names.
-- Reader preferences: `ttl:reader:theme` (`paper` | `night`). The adjustable text-size
-  control was removed on 2026-11-30 at the user's request; it may return later.
-- Typography and paper/night styling come from the scoped generated book CSS, plus the
-  hand-written `naval.css` for the `v2` edition; reader chrome uses the same CSS variables.
-  The reader root carries `data-book=<slug>`, so a book can layer its own content styles
-  without touching the shared sheet.
+```text
+(project root)
+  The-Mind-of-<Name>.html       Source book HTML — the single source of truth
+  <Book>-cover.jpg, part-pN.jpg Source images consumed by extraction
+  index.html                    Vite entry, site meta and title
+src/
+  App.tsx                       Route table, lazy reader
+  components/                   PlatformLayout, SiteHeader, SiteFooter, BookCover,
+                                BrandMark, FeedbackButton
+  config/site.ts                Feedback endpoint keys (empty = preview mode)
+  content/
+    books.ts                    import.meta.glob book discovery, volume order
+    bookExtras.ts               Hand-written book detail copy, keyed by slug
+    shelfProfiles.ts            One English + one Chinese line per shelf card
+    wisdom.ts                   People, verified quotes, sources, rights status
+    resources.ts                Seven resource entries
+    <slug>/                     Generated: meta.json, cover.html, parts/, end.html
+  lib/                          progress.ts, usePageTitle.ts
+  pages/                        One file per route
+  reader/                       book.css (generated) + naval.css / munger.css /
+                                ronaldo.css (hand-written, per edition)
+  styles/                       global.css tokens and platform CSS, reader-ui.css
+  types/                        Shared types
+public/
+  book-assets/<slug>/           Extracted book images
+  resource-assets/              Seven resource icons
+  _redirects                    SPA fallback — required for deep links
+scripts/                        books.mjs, extract-book.mjs, check-content.mjs,
+                                verify.mjs, build-book-markdown.mjs,
+                                resources-final-check.mjs
+```
 
-### Feedback
+## Content pipeline
 
-- `src/components/FeedbackButton.tsx` renders a floating button plus a modal form; it is
-  mounted once in `PlatformLayout`, so it appears on platform pages and not in the reader.
-- Configuration lives in `src/config/site.ts` (`feedback.accessKey`, `feedback.turnstileSiteKey`,
-  `feedback.subject`). No secrets in code beyond that file; an empty access key puts the form
-  into preview mode, which never fakes a successful send.
-- Messages are posted from the browser to the hosted Web3Forms endpoint. No backend, no
-  database, no stored feedback. Turnstile loads on demand only when a site key exists.
+The root HTML files are the only source of truth for book text. Never hand-edit
+anything under `src/content/<slug>/`, `public/book-assets/`, or
+`src/reader/book.css` — extraction overwrites them.
 
-## Code conventions and constraints
+`scripts/books.mjs` is the registry. Each entry declares a `structure`:
 
-- TypeScript strict mode; `noUnusedLocals` and `noUnusedParameters` are enabled. Keep the build clean.
-- Functional React components, hooks, small modules. No unnecessary abstraction or global state.
-- Components in `src/components`, route pages in `src/pages`, helpers in `src/lib`, shared types in `src/types`.
-- Reuse existing design tokens (`:root` in `global.css`) and existing class naming. Preserve the editorial paper/ink/red identity.
-- Reader book styles must remain scoped to `.reader-scope`; never leak them into platform chrome.
-- Maintain accessibility: semantic landmarks, labeled controls, skip link, keyboard Escape for the drawer, visible focus, reduced-motion support.
-- All user-facing copy is English. Match the existing editorial voice and sentence case.
-- Mobile and desktop are both first-class (verification covers 1440px and 390px).
-- Make small, reversible changes. Preserve working functionality and existing book content.
-- After meaningful changes: run `npm run build`, then run the preview server and `node scripts/verify.mjs`. Report actual results, not assumptions.
-- Keep `AGENTS.md` durable and `HANDOFF.md` current. Update `HANDOFF.md` before ending a session or when context is near its limit.
+| structure | Volumes | Markup family |
+| --- | --- | --- |
+| `paper` (default) | One, Two | `.col` / `.part` / `.ch`, shares `book.css` |
+| `v2` | Three | `<main class="main">`, `.part-head` / `.chap` / `.sec`, styled by `naval.css` |
+| `v3` | Four | compiled single-file; extractor rewrites it into `paper` vocabulary |
+| `v5` | Five | same as `v3` plus four review sections folded into one closing panel, styled by `ronaldo.css` |
 
-## Confirmed product decisions
+Pipeline steps: read `<main>`, split into cover / parts / end, extract and
+deduplicate images, write `meta.json` (parts, chapters, word counts, reading
+minutes). `npm run check:content` must pass before any content change ships.
 
-- English-language product; brand name and slogan above are fixed.
-- Book source files at the repository root use ASCII kebab-case:
-  `The-Mind-of-Elon-Musk.html`, `The-Mind-of-Steve-Jobs.html`,
-  `The-Mind-of-Naval-Ravikant.html`. Page titles stay human-readable; only filenames are
-  ASCII. Extraction and integrity scripts depend on these names.
-- Reading is free, accountless, and local-first in Phase 1. No progress sync across devices.
-- Feedback uses a hosted form endpoint (Web3Forms) and optional Turnstile; it is not an
-  account system and does not introduce a backend.
-- Phase 1 launches with one book, preserving all six Parts and their content.
-- The existing visual identity is the starting point: improve it, do not rebuild it.
-- The reader is an immersive route separate from the marketing/platform layout.
-- Library "planned" volumes are directional, not release commitments.
-- Status labels must reflect reality: only reading is live today. Think & Practice and AI Coach are not implemented.
+Adding a volume: put `The-Mind-of-<Name>.html` at the root (ASCII kebab-case),
+register it in `scripts/books.mjs`, run extraction, add shelf copy in
+`shelfProfiles.ts`, add detail copy in `bookExtras.ts`. Routes, Library, and the
+reader pick it up automatically via `import.meta.glob`.
 
-## Prohibited / do not build yet
+## Design language
 
-- No authentication, membership, subscription, payments, community, analytics, or AI Coach in Phase 1.
-- No backend, database, CMS, or unnecessary infrastructure.
-- No production deployment without explicit approval.
-- Do not delete or rewrite existing book content, working features, or original source assets.
-- Do not hand-edit generated book content or `src/reader/book.css`; regenerate instead.
-- Do not add heavy dependencies, UI frameworks, state managers, or speculative abstractions.
-- Do not describe planned features as shipped or live.
-- Do not commit secrets or environment files. Do not commit or push unless the user asks.
+Tokens live in `src/styles/global.css` `:root`.
+
+| Token | Value | Role |
+| --- | --- | --- |
+| `--paper` | `#f8f4ea` | Page background |
+| `--paper-2` / `--paper-3` | `#f3eddf` / `#ece3d1` | Raised and recessed surfaces |
+| `--ink` | `#23201b` | Primary text |
+| `--ink-2` | `#5e564a` | Secondary text |
+| `--ink-3` | `#6f6759` | Muted text, meets 4.5:1 |
+| `--red` / `--red-soft` / `--red-deep` | `#9a3b26` / `#b96a54` / `#7e2e1d` | Editorial accent, used sparingly |
+| `--rule` / `--rule-soft` | `#ddd3c0` / `#e7decd` | Hairlines |
+| `--max` | `1180px` | Content width |
+| `--pad` | `clamp(20px, 4vw, 44px)` | Page gutters |
+| `--header` | `76px`, `64px` on phones | Header height |
+
+Keep the paper/ink/serif identity. Serif for display type, restrained red for
+emphasis, hairline rules, no shadows, no gradients, no decorative animation.
+Reader styles must stay scoped to `.reader-scope` and never leak into platform
+chrome.
+
+## Code conventions
+
+- Functional components and hooks; small modules; no speculative abstraction.
+- Components in `src/components`, routes in `src/pages`, helpers in `src/lib`,
+  content data in `src/content`, shared types in `src/types`.
+- Reuse existing tokens and existing class naming (kebab-case BEM-ish). Do not
+  invent a parallel naming system.
+- All user-facing copy is English, sentence case, editorial voice. Chinese
+  appears only where the product intends it: resource names, and the Zh line of
+  each wisdom quote.
+- TypeScript strict must stay clean; unused locals and parameters fail the build.
+
+## Quality bar
+
+- Body text contrast ≥ 4.5:1. Muted text must not fall below that on paper or
+  in night mode.
+- Visible `:focus-visible` on every interactive element; keyboard reachable in
+  logical order; skip link; labelled controls; Escape closes the reader drawer.
+- Respect `prefers-reduced-motion`.
+- Horizontal overflow must be zero at 1440, 1000, 768, 640, 390, and 320 px.
+- The floating Feedback button must never cover content: static and centered
+  above the footer at ≤1000px, fixed bottom-right above that.
+- Whole-card links must be real `<a href>` elements, not click-handled divs.
+- Images need meaningful `alt`, or `alt=""` when decorative.
+
+## Before every commit
+
+1. `npm run build` passes with no type errors.
+2. `npm run check:content` passes if anything under `src/content` or the source
+   HTML changed.
+3. Preview the build and check the affected pages at the widths above.
+4. Report measured results (numbers, not adjectives), not assumptions.
+
+## Git
+
+- One logical change per commit. Message format: `type(scope): summary`
+  (`feat`, `fix`, `chore`, `docs`), English, imperative, lower case.
+- `main` is production. Pushing deploys. Therefore never push a build that has
+  not passed the checks above.
+- Never force-push, never rewrite published history, never commit secrets.
+- The build is disposable: `dist/` and `node_modules/` stay ignored.
+
+## Prohibited
+
+- No new product surface without explicit approval: no accounts, membership,
+  payments, community, analytics, search, filters, tags, ratings, AI coach, CMS,
+  or backend.
+- No refactor of working modules for taste alone.
+- No new dependency unless it removes more code than it adds.
+- No hand-editing generated content or `src/reader/book.css`.
+- No deleting or rewriting book text or original source assets.
+- No describing planned features as shipped. Status labels must be true.
+- No unbounded polish loops: ship the small fix, iterate later.
+
+## Known gaps
+
+Recorded honestly so nobody re-discovers them as bugs:
+
+- `src/config/site.ts` has an empty `feedback.accessKey`, so the live form runs
+  in preview mode and cannot deliver mail. Filling the key is the only step
+  needed; no code change.
+- `markdown/` holds exports for three of five volumes; `build-book-markdown.mjs`
+  is not wired into `package.json` and must be run with `node` directly.
+- `LibraryPage` hard-codes "Available now" for every volume instead of reading a
+  status field.
+- `public/resource-assets/eudic-ting.png` is a rounded screenshot with an inner
+  border, so it reads as a double frame inside the uniform icon box. Replacing
+  the asset is the only real fix.
+- There is no CI. Verification is local and manual.
 
 ## Session protocol
 
-1. Read `AGENTS.md`, then check `git status` and the code relevant to the task. There is no
-   `HANDOFF.md`: it was retired on 2026-12-02 together with the discarded Steve Jobs draft.
-   Do not recreate it or rely on old session notes.
-2. Focus each session on one clear development goal; do not re-read the whole project.
-3. Update this file only when a durable product or architecture decision changes.
+1. Read this file, then `git status` and the files relevant to the request.
+2. Work on one clear goal per session; do not re-read the whole project.
+3. Verify per "Before every commit", commit per "Git".
+4. Update this file only when a durable product, architecture, or deployment
+   decision changes — not for routine edits.
