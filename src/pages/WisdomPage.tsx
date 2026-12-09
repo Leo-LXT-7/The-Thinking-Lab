@@ -140,32 +140,41 @@ export default function WisdomPage() {
         </div>
 
         <div className="wisdom-quote-list" key={activePerson.id}>
-          {activeQuotes.map((quote) => (
-            <article className="wisdom-quote" key={quote.id}>
-              <div className="wisdom-quote-en">
-                {quote.quoteEn.split('\n\n').map((line) => (
-                  <p key={line}>{line}</p>
-                ))}
-              </div>
-              <button
-                type="button"
-                className={`wisdom-quote-copy${copiedId === quote.id ? ' is-copied' : ''}`}
-                onClick={() => copyQuote(quote.id, quote.quoteEn)}
-                aria-label={
-                  copiedId === quote.id
-                    ? 'Quote copied to clipboard'
-                    : `Copy this quote by ${activePerson.name}`
-                }
-              >
-                {copiedId === quote.id ? 'Copied' : 'Copy'}
-              </button>
-              <div className="wisdom-quote-zh" lang="zh-Hans">
-                {quote.quoteZh.split('\n\n').map((line) => (
-                  <p key={line}>{line}</p>
-                ))}
-              </div>
-            </article>
-          ))}
+          {activeQuotes.map((quote) => {
+            const enLines = quote.quoteEn.split('\n\n');
+            const zhLines = quote.quoteZh.split('\n\n');
+
+            return (
+              <article className="wisdom-quote" key={quote.id}>
+                {enLines.map((line, index) => {
+                  const blockId = `${quote.id}-${index}`;
+
+                  return (
+                    <div className="wisdom-quote-block" key={blockId}>
+                      <div className="wisdom-quote-text">
+                        <p className="wisdom-quote-en">{line}</p>
+                        <p className="wisdom-quote-zh" lang="zh-Hans">
+                          {zhLines[index] ?? ''}
+                        </p>
+                      </div>
+                      <button
+                        type="button"
+                        className={`wisdom-quote-copy${copiedId === blockId ? ' is-copied' : ''}`}
+                        onClick={() => copyQuote(blockId, line)}
+                        aria-label={
+                          copiedId === blockId
+                            ? 'Quote copied to clipboard'
+                            : `Copy this line by ${activePerson.name}`
+                        }
+                      >
+                        {copiedId === blockId ? 'Copied' : 'Copy'}
+                      </button>
+                    </div>
+                  );
+                })}
+              </article>
+            );
+          })}
         </div>
       </section>
     </main>
