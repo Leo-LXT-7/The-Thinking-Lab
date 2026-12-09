@@ -197,8 +197,11 @@ chrome.
 - Reuse existing tokens and existing class naming (kebab-case BEM-ish). Do not
   invent a parallel naming system.
 - All user-facing copy is English, sentence case, editorial voice. Chinese
-  appears only where the product intends it: resource names, and the Zh line of
-  each wisdom quote.
+  appears only where the product intends it: resource names, the Zh line of
+  each wisdom quote, and the home hero's single Chinese line
+  「五本英文人物专题，配中英双语金句」 with its 「先读一句」 entry to `/wisdom`
+  (approved 2026-12-09 so a first-time Chinese reader understands the offer
+  without scrolling). Do not add more Chinese to platform chrome.
 - Wisdom quotes carry one sentence per paragraph. Store them in `wisdom.ts` as
   sentences separated by a blank line (`\n\n`); `WisdomPage` splits on that and
   renders matching paragraphs for En and Zh. Keep the two counts equal.
