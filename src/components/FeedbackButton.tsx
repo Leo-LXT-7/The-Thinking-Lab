@@ -263,8 +263,9 @@ export default function FeedbackButton() {
             ) : (
               <form className="feedback-body" onSubmit={handleSubmit} noValidate>
                 <p className="feedback-lede">
-                  Found a typo, hit a rough passage, or want a thinker added to the
-                  library? Send a note. No account needed.
+                  Corrections, ideas, and collaboration are all welcome — a typo, a rough
+                  passage, a thinker worth adding, or a project worth building together. No
+                  account needed.
                 </p>
 
                 <div className="feedback-row">
