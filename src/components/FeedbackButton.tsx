@@ -133,24 +133,28 @@ export default function FeedbackButton() {
     setError('');
 
     try {
+      // Multipart form data keeps this a CORS simple request. A JSON body
+      // triggers a preflight OPTIONS, which the endpoint's bot protection
+      // answers with a challenge page and the browser reports as a CORS error.
+      const payload = new FormData();
+      payload.append('access_key', accessKey);
+      payload.append('subject', subject);
+      payload.append('from_name', 'The Thinking Lab');
+      payload.append('name', String(data.get('name') ?? '').trim());
+      payload.append('email', String(data.get('email') ?? '').trim());
+      payload.append('message', message);
+      payload.append('page', window.location.href);
+      payload.append('botcheck', '');
+      if (widgetId.current) {
+        payload.append(
+          'cf-turnstile-response',
+          window.turnstile?.getResponse(widgetId.current) ?? '',
+        );
+      }
+
       const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify({
-          access_key: accessKey,
-          subject,
-          from_name: 'The Thinking Lab',
-          name: String(data.get('name') ?? '').trim(),
-          email: String(data.get('email') ?? '').trim(),
-          message,
-          page: window.location.href,
-          'cf-turnstile-response': widgetId.current
-            ? (window.turnstile?.getResponse(widgetId.current) ?? '')
-            : '',
-        }),
+        body: payload,
       });
       const result = (await response.json()) as { success?: boolean; message?: string };
       if (!response.ok || !result.success) {
