@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import {
   wisdomPeople,
   wisdomQuotes,
@@ -8,12 +9,28 @@ import { usePageTitle } from '../lib/usePageTitle';
 
 const initialPerson: PersonId = 'steve-jobs';
 
+/** `?figure=<id>` mirrors the selected tab so a single quote page is shareable. */
+function isPersonId(value: string | null): value is PersonId {
+  return wisdomPeople.some((person) => person.id === value);
+}
+
 export default function WisdomPage() {
   usePageTitle('Words of Wisdom — The Thinking Lab');
-  const [activeId, setActiveId] = useState<PersonId>(initialPerson);
+  const [searchParams, setSearchParams] = useSearchParams();
+  const requested = searchParams.get('figure');
+  const [activeId, setActiveId] = useState<PersonId>(
+    isPersonId(requested) ? requested : initialPerson,
+  );
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const copyTimer = useRef<number | null>(null);
+
+  function selectPerson(id: PersonId) {
+    setActiveId(id);
+    // Replace rather than push: switching tabs is not a navigation step, but
+    // the address bar must always describe what is on screen.
+    setSearchParams({ figure: id }, { replace: true });
+  }
 
   const activeIndex = wisdomPeople.findIndex((person) => person.id === activeId);
   const activePerson = wisdomPeople[activeIndex] ?? wisdomPeople[0];
@@ -66,7 +83,7 @@ export default function WisdomPage() {
     else if (direction === 'last') nextIndex = wisdomPeople.length - 1;
     else nextIndex = (activeIndex + direction + wisdomPeople.length) % wisdomPeople.length;
 
-    setActiveId(wisdomPeople[nextIndex].id);
+    selectPerson(wisdomPeople[nextIndex].id);
     tabRefs.current[nextIndex]?.focus();
   }
 
@@ -96,7 +113,7 @@ export default function WisdomPage() {
                 aria-controls="wisdom-panel"
                 tabIndex={selected ? 0 : -1}
                 className={`wisdom-person${selected ? ' is-active' : ''}`}
-                onClick={() => setActiveId(person.id)}
+                onClick={() => selectPerson(person.id)}
                 onKeyDown={(event) => {
                   if (event.key === 'ArrowRight') {
                     event.preventDefault();
@@ -172,6 +189,13 @@ export default function WisdomPage() {
                     </div>
                   );
                 })}
+
+                <p className="wisdom-quote-source">
+                  <span>Source</span>
+                  <a href={quote.sourceUrl} target="_blank" rel="noreferrer">
+                    {quote.sourceTitle}
+                  </a>
+                </p>
               </article>
             );
           })}
