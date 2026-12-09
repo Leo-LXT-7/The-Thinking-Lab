@@ -2415,6 +2415,12 @@ button {
 
 /* ---------- Words of Wisdom ---------- */
 
+/* Tighter than a generic page head so the first quote lands above the fold. */
+.wisdom-head {
+  padding-top: clamp(38px, 5vw, 68px);
+  padding-bottom: clamp(26px, 3vw, 40px);
+}
+
 .wisdom-head .display-lg {
   margin-bottom: 0;
 }
@@ -2650,6 +2656,36 @@ button {
   letter-spacing: 0.02em;
   line-height: 1.9;
   text-wrap: balance;
+}
+
+.wisdom-quote-source {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 9px;
+  margin: 22px 0 0;
+  color: var(--ink-3);
+  font-family: var(--sans);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.wisdom-quote-source span {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.wisdom-quote-source a {
+  color: var(--ink-2);
+  border-bottom: 1px solid var(--rule);
+}
+
+.wisdom-quote-source a:hover,
+.wisdom-quote-source a:focus-visible {
+  color: var(--ink);
+  border-bottom-color: var(--ink-3);
 }
 
 @keyframes wisdom-fade {
