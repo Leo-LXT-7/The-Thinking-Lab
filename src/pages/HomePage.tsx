@@ -23,12 +23,15 @@ export default function HomePage() {
             The Thinking Lab turns the ideas of exceptional minds into books you can read
             deeply — and, soon, practices you can apply to your own decisions.
           </p>
+          <p className="hero-cn" lang="zh-Hans">
+            五本英文人物专题，配中英双语金句
+          </p>
           <div className="actions">
             <Link to="/library" className="btn btn-primary">
               Explore the Library <span aria-hidden="true">→</span>
             </Link>
-            <Link to={`/book/${book.slug}`} className="text-link">
-              {book.title} <span aria-hidden="true">→</span>
+            <Link to="/wisdom" className="text-link text-link-zh">
+              先读一句 <span aria-hidden="true">→</span>
             </Link>
           </div>
           <div className="hero-meta" aria-label="First book details">

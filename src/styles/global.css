@@ -679,6 +679,22 @@ button {
   margin-bottom: 26px;
 }
 
+/* The one Chinese line on the platform side: what a Chinese reader gets here. */
+.hero-cn {
+  margin: 14px 0 0;
+  color: var(--ink-3);
+  font-family: var(--serif-cn);
+  font-size: 15.5px;
+  letter-spacing: 0.04em;
+  line-height: 1.7;
+}
+
+.text-link-zh {
+  font-family: var(--serif-cn);
+  font-size: 14px;
+  letter-spacing: 0.06em;
+}
+
 .hero-meta {
   display: flex;
   flex-wrap: wrap;
