@@ -142,7 +142,11 @@ export default function WisdomPage() {
         <div className="wisdom-quote-list" key={activePerson.id}>
           {activeQuotes.map((quote) => (
             <article className="wisdom-quote" key={quote.id}>
-              <p className="wisdom-quote-en">{quote.quoteEn}</p>
+              <div className="wisdom-quote-en">
+                {quote.quoteEn.split('\n\n').map((line) => (
+                  <p key={line}>{line}</p>
+                ))}
+              </div>
               <button
                 type="button"
                 className={`wisdom-quote-copy${copiedId === quote.id ? ' is-copied' : ''}`}
@@ -155,7 +159,11 @@ export default function WisdomPage() {
               >
                 {copiedId === quote.id ? 'Copied' : 'Copy'}
               </button>
-              <p className="wisdom-quote-zh" lang="zh-Hans">{quote.quoteZh}</p>
+              <div className="wisdom-quote-zh" lang="zh-Hans">
+                {quote.quoteZh.split('\n\n').map((line) => (
+                  <p key={line}>{line}</p>
+                ))}
+              </div>
             </article>
           ))}
         </div>

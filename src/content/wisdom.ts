@@ -67,10 +67,12 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
     {
       id: 'jobs-01',
       personId: 'steve-jobs',
-      quoteEn:
-        'You can’t connect the dots looking forward; you can only connect them looking backwards. So you have to trust that the dots will somehow connect in your future.',
-      quoteZh:
-        '向前看，你无法把点滴串联起来；只有回头看，才能看清它们之间的联系。所以你必须相信，这些点滴终会在未来某处相连。',
+      quoteEn: `You can’t connect the dots looking forward; you can only connect them looking backwards.
+
+You have to trust that the dots will somehow connect in your future.`,
+      quoteZh: `向前看，你无法把点滴串联起来；只有回头看，才能看清它们之间的联系。
+
+你必须相信，这些点滴终会在未来某处相连。`,
       ...jobsSource,
       verificationStatus: 'verified_primary',
       rightsStatus: 'review_pending',
@@ -78,10 +80,12 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
     {
       id: 'jobs-02',
       personId: 'steve-jobs',
-      quoteEn:
-        'Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work. And the only way to do great work is to love what you do.',
-      quoteZh:
-        '工作将占据你人生很大一部分。真正令你满足的，是去做你认为了不起的事；而做出色工作的唯一方法，是热爱自己所做的事。',
+      quoteEn: `Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work.
+
+The only way to do great work is to love what you do.`,
+      quoteZh: `工作将占据你人生很大一部分。真正令你满足的，是去做你认为了不起的事。
+
+做出色工作的唯一方法，是热爱自己所做的事。`,
       ...jobsSource,
       verificationStatus: 'verified_primary',
       rightsStatus: 'review_pending',
@@ -89,10 +93,16 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
     {
       id: 'jobs-03',
       personId: 'steve-jobs',
-      quoteEn:
-        'Remembering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason not to follow your heart.',
-      quoteZh:
-        '记住自己终将死去，是我所知避免“患得患失”陷阱的最好办法。你本就赤身而来，一无所有，没有理由不追随自己的内心。',
+      quoteEn: `Remembering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose.
+
+You are already naked.
+
+There is no reason not to follow your heart.`,
+      quoteZh: `记住自己终将死去，是我所知避免“患得患失”陷阱的最好办法。
+
+你本就赤身而来，一无所有。
+
+没有理由不追随自己的内心。`,
       ...jobsSource,
       verificationStatus: 'verified_primary',
       rightsStatus: 'review_pending',
@@ -100,10 +110,12 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
     {
       id: 'jobs-04',
       personId: 'steve-jobs',
-      quoteEn:
-        'Your time is limited, so don’t waste it living someone else’s life. Don’t be trapped by dogma — which is living with the results of other people’s thinking.',
-      quoteZh:
-        '你的时间有限，别浪费在过别人的生活上。不要被教条困住——那是活在别人思考的结果里。',
+      quoteEn: `Your time is limited, so don’t waste it living someone else’s life.
+
+Don’t be trapped by dogma — which is living with the results of other people’s thinking.`,
+      quoteZh: `你的时间有限，别浪费在过别人的生活上。
+
+不要被教条困住——那是活在别人思考的结果里。`,
       ...jobsSource,
       verificationStatus: 'verified_primary',
       rightsStatus: 'review_pending',
@@ -134,10 +146,12 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
     {
       id: 'jobs-07',
       personId: 'steve-jobs',
-      quoteEn:
-        'Technology alone is not enough. It’s technology married with liberal arts, married with the humanities, that yields us the result that makes our heart sing.',
-      quoteZh:
-        '仅有技术是不够的。只有技术与人文、与博雅教育结合，才能产生让我们心弦共鸣的结果。',
+      quoteEn: `Technology alone is not enough.
+
+It’s technology married with liberal arts, married with the humanities, that yields us the result that makes our heart sing.`,
+      quoteZh: `仅有技术是不够的。
+
+只有技术与人文、与博雅教育结合，才能产生让我们心弦共鸣的结果。`,
       sourceTitle: 'iPad 2 launch event, 2011',
       sourceUrl: 'https://fortune.com/2011/04/03/ipad-ad-as-mission-statement/',
       verificationStatus: 'verified_secondary',
@@ -158,10 +172,12 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
     {
       id: 'jobs-09',
       personId: 'steve-jobs',
-      quoteEn:
-        'Simple can be harder than complex: You have to work hard to get your thinking clean to make it simple. But it’s worth it in the end because once you get there, you can move mountains.',
-      quoteZh:
-        '简单往往比复杂更难：你必须费力理清思路，才能做到简单。但最终值得——因为一旦做到，你就能移山。',
+      quoteEn: `Simple can be harder than complex: You have to work hard to get your thinking clean to make it simple.
+
+It’s worth it in the end because once you get there, you can move mountains.`,
+      quoteZh: `简单往往比复杂更难：你必须费力理清思路，才能做到简单。
+
+最终值得——因为一旦做到，你就能移山。`,
       sourceTitle: 'BusinessWeek interview, 1998',
       sourceUrl:
         'https://www.bloomberg.com/news/articles/1998-05-25/steve-jobs-on-apples-resurgence',
@@ -318,10 +334,12 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
     {
       id: 'naval-02',
       personId: 'naval-ravikant',
-      quoteEn:
-        'You’re not going to get rich renting out your time. You must own equity — a piece of a business — to gain your financial freedom.',
-      quoteZh:
-        '靠出租时间无法致富。你必须拥有股权——企业的一部分——才能获得财务自由。',
+      quoteEn: `You’re not going to get rich renting out your time.
+
+You must own equity — a piece of a business — to gain your financial freedom.`,
+      quoteZh: `靠出租时间无法致富。
+
+你必须拥有股权——企业的一部分——才能获得财务自由。`,
       sourceTitle: 'The Almanack of Naval Ravikant — How to Get Rich',
       sourceUrl:
         'https://www.navalmanack.com/almanack-of-naval-ravikant/understanding-how-wealth-is-created',
@@ -343,10 +361,12 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
     {
       id: 'naval-04',
       personId: 'naval-ravikant',
-      quoteEn:
-        'Play iterated games. All the returns in life, whether in wealth, relationships, or knowledge, come from compound interest.',
-      quoteZh:
-        '玩重复博弈。人生中所有的回报——财富、关系、知识——都来自复利。',
+      quoteEn: `Play iterated games.
+
+All the returns in life, whether in wealth, relationships, or knowledge, come from compound interest.`,
+      quoteZh: `玩重复博弈。
+
+人生中所有的回报——财富、关系、知识——都来自复利。`,
       sourceTitle: 'The Almanack of Naval Ravikant — How to Get Rich',
       sourceUrl:
         'https://www.navalmanack.com/almanack-of-naval-ravikant/understanding-how-wealth-is-created',
@@ -368,10 +388,12 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
     {
       id: 'naval-06',
       personId: 'naval-ravikant',
-      quoteEn:
-        'Specific knowledge is knowledge you cannot be trained for. If society can train you, it can train someone else and replace you.',
-      quoteZh:
-        '专长知识是无法被培训出来的知识。如果社会能培训你，它也能培训别人来取代你。',
+      quoteEn: `Specific knowledge is knowledge you cannot be trained for.
+
+If society can train you, it can train someone else and replace you.`,
+      quoteZh: `专长知识是无法被培训出来的知识。
+
+如果社会能培训你，它也能培训别人来取代你。`,
       sourceTitle: 'The Almanack of Naval Ravikant — How to Get Rich',
       sourceUrl:
         'https://www.navalmanack.com/almanack-of-naval-ravikant/understanding-how-wealth-is-created',
@@ -595,10 +617,12 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
     {
       id: 'ronaldo-05',
       personId: 'cristiano-ronaldo',
-      quoteEn:
-        'I am not a perfectionist, but I like to feel that things are done well. More important than that, I feel an endless need to learn, to improve, to evolve — not only to please the coach and the fans, but also to feel satisfied with myself.',
-      quoteZh:
-        '我不是完美主义者，但我希望事情被做好。更重要的是，我始终渴望学习、进步、进化——不只是为了取悦教练和球迷，也是为了让自己满意。',
+      quoteEn: `I am not a perfectionist, but I like to feel that things are done well.
+
+More important than that, I feel an endless need to learn, to improve, to evolve — not only to please the coach and the fans, but also to feel satisfied with myself.`,
+      quoteZh: `我不是完美主义者，但我希望事情被做好。
+
+更重要的是，我始终渴望学习、进步、进化——不只是为了取悦教练和球迷，也是为了让自己满意。`,
       sourceTitle: 'UEFA.com, “Ronaldo on Ronaldo”',
       sourceUrl:
         'https://www.uefa.com/uefachampionsleague/news/0240-0e9820faf5bc-aef12ea39713-1000--how-do-gerd-muller-lionel-messi-and-cristiano-ronaldo-co/',
@@ -645,10 +669,12 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
     {
       id: 'ronaldo-09',
       personId: 'cristiano-ronaldo',
-      quoteEn:
-        'We are not friends, but we have shared this stage for 15 years. I know that he has pushed me to be a better player and I have pushed him to be a better player as well.',
-      quoteZh:
-        '我们不是朋友，但在同一个舞台上共享了十五年。我知道他推动我成为更好的球员，我也推动他成为更好的球员。',
+      quoteEn: `We are not friends, but we have shared this stage for 15 years.
+
+I know that he has pushed me to be a better player and I have pushed him to be a better player as well.`,
+      quoteZh: `我们不是朋友，但在同一个舞台上共享了十五年。
+
+我知道他推动我成为更好的球员，我也推动他成为更好的球员。`,
       sourceTitle: 'ITV interview with Piers Morgan, 2019',
       sourceUrl:
         'https://www.the-independent.com/sport/football/european/cristiano-ronaldo-piers-morgan-interview-lionel-messi-ballon-d-or-champions-league-a9109736.html',

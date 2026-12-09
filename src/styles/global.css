@@ -2766,6 +2766,20 @@ button {
   text-wrap: balance;
 }
 
+.wisdom-quote-en p,
+.wisdom-quote-zh p {
+  margin: 0;
+  text-wrap: balance;
+}
+
+.wisdom-quote-en p + p {
+  margin-top: 0.5em;
+}
+
+.wisdom-quote-zh p + p {
+  margin-top: 0.72em;
+}
+
 @keyframes wisdom-fade {
   from {
     opacity: 0;

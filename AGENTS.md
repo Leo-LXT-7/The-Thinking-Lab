@@ -199,6 +199,9 @@ chrome.
 - All user-facing copy is English, sentence case, editorial voice. Chinese
   appears only where the product intends it: resource names, and the Zh line of
   each wisdom quote.
+- Wisdom quotes carry one sentence per paragraph. Store them in `wisdom.ts` as
+  sentences separated by a blank line (`\n\n`); `WisdomPage` splits on that and
+  renders matching paragraphs for En and Zh. Keep the two counts equal.
 - TypeScript strict must stay clean; unused locals and parameters fail the build.
 
 ## Quality bar
