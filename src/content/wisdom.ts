@@ -38,8 +38,10 @@ export const wisdomPeople: WisdomPerson[] = [
     id: 'naval-ravikant',
     name: 'Naval Ravikant',
     field: 'Investor & philosopher',
-    image: '/book-assets/the-mind-of-naval-ravikant/cover.jpg',
-    imagePosition: '50% 30%',
+    // Tighter 4:5 crop of the volume cover: the full cover puts him far from
+    // the lens, so his face read smaller than the other four in the tab row.
+    image: '/portraits/naval-ravikant-wisdom.jpg',
+    imagePosition: '50% 50%',
   },
   {
     id: 'charlie-munger',
@@ -457,7 +459,7 @@ If society can train you, it can train someone else and replace you.`,
       personId: 'charlie-munger',
       quoteEn:
         'Spend each day trying to be a little wiser than you were when you woke up.',
-      quoteZh: '每天睡前，试着比清晨醒来时更聪明一点。',
+      quoteZh: '每天都努力一点，让自己比清晨醒来时更有智慧。',
       sourceTitle: 'Poor Charlie’s Almanack',
       sourceUrl: 'https://www.expensivity.com/quotations/charlie-munger-quotations/',
       verificationStatus: 'verified_secondary',
