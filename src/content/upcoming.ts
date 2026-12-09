@@ -7,8 +7,9 @@
 export interface UpcomingPerson {
   slug: string;
   name: string;
-  /** Two letters used as the muted cover mark until real cover art exists. */
-  initials: string;
+  /** Portrait used on the shelf card, served from /public/portraits. */
+  cover: string;
+  coverAlt: string;
   /** Matches the shelf wording pattern: The Art of … */
   art: string;
   /** One short Chinese line, same pattern as the live shelf cards. */
@@ -23,7 +24,8 @@ export const upcomingPeople: UpcomingPerson[] = [
   {
     slug: 'kobe-bryant',
     name: 'Kobe Bryant',
-    initials: 'KB',
+    cover: '/portraits/kobe-bryant.jpg',
+    coverAlt: 'Portrait of Kobe Bryant in a Los Angeles Lakers jersey',
     art: 'The Art of Mastery',
     artZh: '极致训练与曼巴精神',
     tagline:
@@ -37,7 +39,8 @@ export const upcomingPeople: UpcomingPerson[] = [
   {
     slug: 'warren-buffett',
     name: 'Warren Buffett',
-    initials: 'WB',
+    cover: '/portraits/warren-buffett.jpg',
+    coverAlt: 'Portrait of Warren Buffett wearing glasses and a red tie',
     art: 'The Art of Compounding',
     artZh: '复利思维与长期主义',
     tagline:
@@ -51,7 +54,8 @@ export const upcomingPeople: UpcomingPerson[] = [
   {
     slug: 'richard-feynman',
     name: 'Richard Feynman',
-    initials: 'RF',
+    cover: '/portraits/richard-feynman.jpg',
+    coverAlt: 'Profile portrait of Richard Feynman in front of a chalkboard',
     art: 'The Art of Understanding',
     artZh: '好奇心与科学思维',
     tagline:
@@ -65,7 +69,8 @@ export const upcomingPeople: UpcomingPerson[] = [
   {
     slug: 'bruce-lee',
     name: 'Bruce Lee',
-    initials: 'BL',
+    cover: '/portraits/bruce-lee.jpg',
+    coverAlt: 'Portrait of Bruce Lee against a blue background',
     art: 'The Art of Adapting',
     artZh: '适应、简化与自我突破',
     tagline:

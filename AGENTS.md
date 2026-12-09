@@ -102,7 +102,11 @@ shared paper reference design itself changes; `v2` books refuse `--css`.
 Announced-but-unwritten volumes live in `src/content/upcoming.ts`, not
 `books.ts`: they render as muted shelf cards and link to `/upcoming/:slug`,
 which has no contents list, no reader entry, and no progress. They never count
-toward the published-volume numbers.
+toward the published-volume numbers. Each card shows a portrait from
+`public/portraits/<slug>.jpg` (1200×900, 4:3, pre-cropped) declared as
+`cover` / `coverAlt` in `upcoming.ts`; the 44% paper scrim on
+`.shelf-card.is-upcoming .shelf-cover::after` is what keeps them from competing
+with live volumes — do not remove it.
 
 ## Repository layout
 
@@ -132,6 +136,7 @@ src/
 public/
   book-assets/<slug>/           Extracted book images
   resource-assets/              Seven resource icons
+  portraits/                    Coming-soon card portraits (hand-added, 4:3)
   _redirects                    SPA fallback — required for deep links
 scripts/                        books.mjs, extract-book.mjs, check-content.mjs,
                                 verify.mjs, build-book-markdown.mjs,

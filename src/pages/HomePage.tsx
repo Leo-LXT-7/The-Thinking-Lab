@@ -157,9 +157,7 @@ export default function HomePage() {
               aria-label={`${person.name} — ${person.art} (coming soon)`}
             >
               <div className="shelf-cover">
-                <span className="shelf-initial" aria-hidden="true">
-                  {person.initials}
-                </span>
+                <img src={person.cover} alt={person.coverAlt} loading="lazy" />
                 <span className="status shelf-badge">Coming soon</span>
               </div>
               <div className="shelf-copy">
