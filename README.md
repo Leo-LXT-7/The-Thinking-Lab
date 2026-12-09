@@ -139,9 +139,8 @@ every route except the home page.
 ## Boundaries
 
 - No accounts, payments, or sync. Progress is per browser and per device.
-- The feedback form is wired to Web3Forms but has no access key configured yet,
-  so it currently validates and reports that it is not connected rather than
-  faking a send. Adding `feedback.accessKey` in `src/config/site.ts` turns it on.
+- The feedback form is live: messages post to Web3Forms and land in the
+  maintainer's inbox. Nothing is stored on the site and no account is needed.
 - Planned modules — My Learning, Think & Practice, AI Coach — are not built and
   are not described as available anywhere in the product.
 

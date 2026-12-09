@@ -45,6 +45,20 @@ Directional, not committed. Do not build any of these without explicit approval.
 (`/library`, `/read/:slug`) from 404-ing on refresh. Never delete it, and confirm
 it still lands in `dist/_redirects` after a build.
 
+## Feedback
+
+`src/components/FeedbackButton.tsx` posts to Web3Forms; the access key lives in
+`src/config/site.ts` and is public by design (it ships in the bundle).
+
+Keep the payload a multipart `FormData`. Posting a JSON body adds a CORS
+preflight, the endpoint's edge protection answers that `OPTIONS` with a
+challenge page, and the browser reports it as a CORS failure — a bug that only
+shows up in a real browser. Verified working on the production domain.
+
+Turnstile stays off until spam actually appears. Enabling it needs the site key
+here *and* the matching secret enabled in the Web3Forms dashboard; half of that
+pair blocks real readers.
+
 ## Stack (fixed)
 
 React 19.3 · TypeScript 7 (strict, `noUnusedLocals`, `noUnusedParameters`) ·
@@ -222,9 +236,6 @@ chrome.
 
 Recorded honestly so nobody re-discovers them as bugs:
 
-- `src/config/site.ts` has an empty `feedback.accessKey`, so the live form runs
-  in preview mode and cannot deliver mail. Filling the key is the only step
-  needed; no code change.
 - `markdown/` holds exports for three of five volumes; `build-book-markdown.mjs`
   is not wired into `package.json` and must be run with `node` directly.
 - `LibraryPage` hard-codes "Available now" for every volume instead of reading a
