@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { BookCover } from '../components/BookCover';
 import { books } from '../content/books';
 import { shelfProfiles } from '../content/shelfProfiles';
+import { upcomingPeople } from '../content/upcoming';
 import { formatReadingTime } from '../lib/progress';
 import { usePageTitle } from '../lib/usePageTitle';
 
@@ -146,6 +147,28 @@ export default function HomePage() {
               </Link>
             );
           })}
+
+          {upcomingPeople.map((person) => (
+            <Link
+              key={person.slug}
+              to={`/upcoming/${person.slug}`}
+              className="shelf-card is-upcoming"
+              data-slug={person.slug}
+              aria-label={`${person.name} — ${person.art} (coming soon)`}
+            >
+              <div className="shelf-cover">
+                <span className="shelf-initial" aria-hidden="true">
+                  {person.initials}
+                </span>
+                <span className="status shelf-badge">Coming soon</span>
+              </div>
+              <div className="shelf-copy">
+                <h3 className="shelf-title">{person.name}</h3>
+                <p className="shelf-art">{person.art}</p>
+                <p className="shelf-art-zh">{person.artZh}</p>
+              </div>
+            </Link>
+          ))}
         </div>
       </section>
 

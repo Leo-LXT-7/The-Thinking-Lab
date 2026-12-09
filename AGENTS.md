@@ -91,12 +91,18 @@ shared paper reference design itself changes; `v2` books refuse `--css`.
 | `/` | `HomePage` | Platform chrome |
 | `/library` | `LibraryPage` | All five volumes |
 | `/book/:slug` | `BookPage` | Cover, stats, contents, start/continue |
+| `/upcoming/:slug` | `UpcomingPage` | Planning page for announced, unwritten volumes |
 | `/read/:slug` | `ReaderPage` | Lazy-loaded, no platform header/footer |
 | `/wisdom` | `WisdomPage` | Five people, bilingual quotes, COPY buttons |
 | `/resources` | `ResourcesPage` | Seven external resources, whole-card links |
 | `*` | `NotFoundPage` | |
 
 `slug` is the full content folder name, e.g. `the-mind-of-steve-jobs`.
+
+Announced-but-unwritten volumes live in `src/content/upcoming.ts`, not
+`books.ts`: they render as muted shelf cards and link to `/upcoming/:slug`,
+which has no contents list, no reader entry, and no progress. They never count
+toward the published-volume numbers.
 
 ## Repository layout
 

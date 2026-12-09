@@ -2300,6 +2300,61 @@ button {
   font-size: 14px;
 }
 
+/* ---------- upcoming shelf cards ---------- */
+
+.shelf-card.is-upcoming {
+  color: var(--ink-2);
+  background: color-mix(in srgb, var(--paper-2) 55%, var(--paper));
+  border-color: var(--rule-soft);
+}
+
+.shelf-card.is-upcoming:hover {
+  border-color: var(--ink-3);
+  transform: translateY(-2px);
+}
+
+.shelf-card.is-upcoming .shelf-cover {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+}
+
+/* A light scrim keeps the card present without competing with live volumes. */
+.shelf-card.is-upcoming .shelf-cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: color-mix(in srgb, var(--paper) 44%, transparent);
+  pointer-events: none;
+  transition: background 0.22s var(--ease);
+}
+
+.shelf-card.is-upcoming:hover .shelf-cover::after {
+  background: color-mix(in srgb, var(--paper) 16%, transparent);
+}
+
+.shelf-initial {
+  color: var(--ink-3);
+  font-family: var(--serif);
+  font-size: clamp(36px, 3.4vw, 48px);
+  letter-spacing: 0.08em;
+  opacity: 0.5;
+}
+
+.shelf-badge {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  z-index: 1;
+  background: var(--paper);
+  font-size: 9px;
+}
+
+.shelf-card.is-upcoming .shelf-title {
+  color: var(--ink-2);
+}
+
 /* ---------- library volume spacing ---------- */
 
 .library-feature + .library-feature {
@@ -2900,5 +2955,87 @@ button {
       #000 calc(100% - 32px),
       transparent 100%
     );
+  }
+}
+
+/* ---------- upcoming volume page ---------- */
+
+.upcoming-hero {
+  max-width: 760px;
+  padding: clamp(40px, 6vw, 72px) 0 clamp(26px, 3.5vw, 40px);
+}
+
+.upcoming-hero .display-lg {
+  margin-bottom: 0;
+}
+
+.upcoming-art {
+  margin: 18px 0 0;
+  color: var(--ink-2);
+  font-family: var(--serif);
+  font-size: clamp(18px, 2vw, 22px);
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.upcoming-zh {
+  margin: 8px 0 0;
+  color: var(--ink-3);
+  font-family: var(--sans);
+  font-size: 12.5px;
+  letter-spacing: 0.06em;
+}
+
+.upcoming-tagline {
+  max-width: 46ch;
+  margin: 22px 0 0;
+  color: var(--ink);
+  font-size: clamp(17px, 1.5vw, 19px);
+  line-height: 1.6;
+}
+
+.upcoming-intro {
+  max-width: 66ch;
+  margin-top: clamp(24px, 3vw, 38px);
+  padding-top: clamp(28px, 3.5vw, 40px);
+  border-top: 1px solid var(--rule-soft);
+}
+
+.upcoming-intro p {
+  margin: 0 0 1.15em;
+  color: var(--ink-2);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.upcoming-intro .eyebrow {
+  margin-bottom: 20px;
+}
+
+.upcoming-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 28px;
+  margin-top: clamp(36px, 5vw, 56px);
+  padding: clamp(26px, 3.5vw, 38px) 0 clamp(64px, 9vw, 104px);
+  border-top: 1px solid var(--rule-soft);
+}
+
+.upcoming-foot-note {
+  max-width: 46ch;
+  margin: 0;
+  color: var(--ink-3);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .upcoming-hero {
+    padding-top: 34px;
+  }
+
+  .upcoming-intro p {
+    font-size: 16px;
   }
 }

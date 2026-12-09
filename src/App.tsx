@@ -6,6 +6,7 @@ import LibraryPage from './pages/LibraryPage';
 import BookPage from './pages/BookPage';
 import ResourcesPage from './pages/ResourcesPage';
 import WisdomPage from './pages/WisdomPage';
+import UpcomingPage from './pages/UpcomingPage';
 import NotFoundPage from './pages/NotFoundPage';
 
 const ReaderPage = lazy(() => import('./pages/ReaderPage'));
@@ -28,6 +29,7 @@ export default function App() {
         <Route path="wisdom" element={<WisdomPage />} />
         <Route path="resources" element={<ResourcesPage />} />
         <Route path="book/:slug" element={<BookPage />} />
+        <Route path="upcoming/:slug" element={<UpcomingPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
       <Route
