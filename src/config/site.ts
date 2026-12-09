@@ -12,7 +12,7 @@
 export const siteConfig = {
   feedback: {
     /** e.g. "a1b2c3d4-0000-1111-2222-333344445555". Empty starts preview mode. */
-    accessKey: '',
+    accessKey: 'd0fec1ce-ff4a-473c-93e5-1b4cd15ae6d8',
     /** Cloudflare Turnstile site key. Empty skips the human check. */
     turnstileSiteKey: '',
     /** Subject line of the email the site owner receives. */
