@@ -25,7 +25,7 @@ export const upcomingPeople: UpcomingPerson[] = [
     name: 'Kobe Bryant',
     initials: 'KB',
     art: 'The Art of Mastery',
-    artZh: '技艺与心性',
+    artZh: '极致训练与曼巴精神',
     tagline:
       'A method for turning repetition into mastery — and pressure into attention.',
     intro: [
@@ -39,7 +39,7 @@ export const upcomingPeople: UpcomingPerson[] = [
     name: 'Warren Buffett',
     initials: 'WB',
     art: 'The Art of Compounding',
-    artZh: '复利与耐心',
+    artZh: '复利思维与长期主义',
     tagline:
       'A method for deciding slowly, holding long, and letting time do the work.',
     intro: [
@@ -53,7 +53,7 @@ export const upcomingPeople: UpcomingPerson[] = [
     name: 'Richard Feynman',
     initials: 'RF',
     art: 'The Art of Understanding',
-    artZh: '理解与好奇',
+    artZh: '好奇心与科学思维',
     tagline:
       'A method for understanding anything well enough to explain it plainly.',
     intro: [
@@ -67,7 +67,7 @@ export const upcomingPeople: UpcomingPerson[] = [
     name: 'Bruce Lee',
     initials: 'BL',
     art: 'The Art of Adapting',
-    artZh: '适应与无形',
+    artZh: '适应、简化与自我突破',
     tagline:
       'A method for staying formless when the situation refuses to hold still.',
     intro: [
