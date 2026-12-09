@@ -65,46 +65,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="home-feature wrap">
-        <div className="section-head split">
-          <div>
-            <p className="eyebrow">Now in the Library</p>
-            <h2 className="display-md">Volume One. Six ways of thinking.</h2>
-          </div>
-          <p className="section-lede">
-            The Mind of Elon Musk is a curated intellectual portrait in six parts — from
-            first principles and engineering to the human cost of ambition.
-          </p>
-        </div>
-
-        <div className="feature-layout">
-          <div className="feature-visual">
-            <BookCover book={book} />
-          </div>
-          <div className="feature-parts">
-            {book.parts.map((part) => (
-              <Link
-                key={part.id}
-                to={`/read/${book.slug}#${part.id}`}
-                className="part-row"
-              >
-                <span className="part-numeral">{part.number.replace('Part ', '')}</span>
-                <span className="part-copy">
-                  <span className="part-title">{part.title}</span>
-                  <span className="part-sub">{part.subtitle}</span>
-                </span>
-                <span className="part-arrow" aria-hidden="true">
-                  →
-                </span>
-              </Link>
-            ))}
-            <Link to={`/book/${book.slug}`} className="btn btn-primary feature-cta">
-              Open the book <span aria-hidden="true">→</span>
-            </Link>
-          </div>
-        </div>
-      </section>
-
       <section className="home-shelf wrap">
         <div className="section-head split">
           <div>
