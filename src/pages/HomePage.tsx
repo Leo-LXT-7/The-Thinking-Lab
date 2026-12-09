@@ -193,8 +193,8 @@ export default function HomePage() {
             <span className="method-no">01</span>
             <h3>Read</h3>
             <p>
-              Immersive long-form books with adjustable type, a night mode, and reading
-              progress that stays with you.
+              Immersive long-form books with a night mode and reading progress that stays
+              with you.
             </p>
             <span className="status is-live">Available now</span>
           </article>
@@ -214,7 +214,7 @@ export default function HomePage() {
               Exercises, knowledge checks, and an AI coach for applying these frameworks to
               real problems.
             </p>
-            <span className="status">Planned</span>
+            <span className="status">In development</span>
           </article>
         </div>
       </section>

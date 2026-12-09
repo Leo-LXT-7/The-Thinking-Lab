@@ -72,7 +72,7 @@ export const resources: Resource[] = [
     name: '100LS',
     description:
       'Build listening and speaking skills through repeated practice with your favorite film.',
-    url: 'https://product.dangdang.com/11783210389.html',
+    url: 'https://book.douban.com/subject/34913119/',
     icon: '/resource-assets/100ls-cover.jpg',
     iconShape: 'book',
   },

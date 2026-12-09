@@ -25,8 +25,8 @@ Directional, not committed. Do not build any of these without explicit approval.
 | Wisdom | Five figures, bilingual quotes, sources | Live |
 | Resources | Seven curated English-learning tools | Live |
 | My Learning | Reading history, bookmarks, notes | Not started |
-| Think & Practice | Quizzes, exercises, review | Not started |
-| AI Coach | AI learning assistant | Not started |
+| Think & Practice | Quizzes, exercises, review | In development |
+| AI Coach | AI learning assistant | In development |
 | Accounts & payments | Membership, paid content, analytics | Not started |
 
 ## Live deployment

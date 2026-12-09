@@ -33,7 +33,7 @@ export default function SiteFooter() {
             Practice <em className="footer-status">In development</em>
           </span>
           <span>
-            AI Coach <em className="footer-status">Planned</em>
+            AI Coach <em className="footer-status">In development</em>
           </span>
         </div>
       </div>
