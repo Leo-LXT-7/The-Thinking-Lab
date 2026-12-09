@@ -133,14 +133,18 @@ export default function HomePage() {
                 data-slug={item.slug}
               >
                 <div className="shelf-cover">
-                  <img src={item.coverImage} alt={item.coverAlt} />
+                  {/* The link already names the volume, so the portrait is
+                      decorative here and must not repeat the name. */}
+                  <img src={item.coverImage} alt="" loading="lazy" />
                 </div>
                 <div className="shelf-copy">
                   <h3 className="shelf-title">{profile?.name ?? item.title}</h3>
                   {profile && (
                     <>
                       <p className="shelf-art">{profile.art}</p>
-                      <p className="shelf-art-zh">{profile.artZh}</p>
+                      <p className="shelf-art-zh" lang="zh-Hans">
+                        {profile.artZh}
+                      </p>
                     </>
                   )}
                 </div>
@@ -157,13 +161,15 @@ export default function HomePage() {
               aria-label={`${person.name} — ${person.art} (coming soon)`}
             >
               <div className="shelf-cover">
-                <img src={person.cover} alt={person.coverAlt} loading="lazy" />
+                <img src={person.cover} alt="" loading="lazy" />
                 <span className="status shelf-badge">Coming soon</span>
               </div>
               <div className="shelf-copy">
                 <h3 className="shelf-title">{person.name}</h3>
                 <p className="shelf-art">{person.art}</p>
-                <p className="shelf-art-zh">{person.artZh}</p>
+                <p className="shelf-art-zh" lang="zh-Hans">
+                  {person.artZh}
+                </p>
               </div>
             </Link>
           ))}

@@ -81,7 +81,7 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
       quoteEn:
         'Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work. And the only way to do great work is to love what you do.',
       quoteZh:
-        '工作将占据你人生很大一部分。真正令你满足的，是去做你认为了不起的事；而成就了不起的唯一方式，是热爱你所做的事。',
+        '工作将占据你人生很大一部分。真正令你满足的，是去做你认为了不起的事；而做出色工作的唯一方法，是热爱自己所做的事。',
       ...jobsSource,
       verificationStatus: 'verified_primary',
       rightsStatus: 'review_pending',
@@ -281,7 +281,7 @@ export const wisdomQuotes: Record<PersonId, WisdomQuote[]> = {
       id: 'musk-09',
       personId: 'elon-musk',
       quoteEn: 'I would like to die on Mars. Just not on impact.',
-      quoteZh: '我希望死在火星上。只是别是撞击而死。',
+      quoteZh: '我希望死在火星上。但别死于撞击。',
       sourceTitle: 'SXSW keynote, 2013',
       sourceUrl:
         'https://www.hollywoodreporter.com/news/general-news/sxsw-elon-musk-would-like-427154/',

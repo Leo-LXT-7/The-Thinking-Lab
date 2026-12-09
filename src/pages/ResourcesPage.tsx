@@ -15,32 +15,44 @@ export default function ResourcesPage() {
 
       <section className="wrap resource-section" aria-label="Selected English resources">
         <div className="resource-grid">
-          {resources.map((resource) => (
-            <a
-              className="resource-card"
-              href={resource.url}
-              key={resource.id}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`${resource.name} — ${resource.description} (opens in a new tab)`}
-            >
-              <span
-                className={`resource-icon${resource.iconShape === 'book' ? ' is-book' : ''}`}
+          {resources.map((resource) => {
+            const isChinese = /[\u4e00-\u9fff]/.test(resource.name);
+            // Declare intrinsic size so lazy images reserve space while loading.
+            const iconWidth = resource.iconShape === 'book' ? 34 : 36;
+            const iconHeight = resource.iconShape === 'book' ? 50 : 36;
+
+            return (
+              <a
+                className="resource-card"
+                href={resource.url}
+                key={resource.id}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${resource.name} — ${resource.description} (opens in a new tab)`}
               >
-                <img src={resource.icon} alt="" loading="lazy" />
-              </span>
-              <div className="resource-copy">
-                <h2
-                  className={`resource-name${
-                    /[\u4e00-\u9fff]/.test(resource.name) ? ' is-zh' : ''
-                  }`}
+                <span
+                  className={`resource-icon${resource.iconShape === 'book' ? ' is-book' : ''}`}
                 >
-                  {resource.name}
-                </h2>
-                <p className="resource-description">{resource.description}</p>
-              </div>
-            </a>
-          ))}
+                  <img
+                    src={resource.icon}
+                    alt=""
+                    loading="lazy"
+                    width={iconWidth}
+                    height={iconHeight}
+                  />
+                </span>
+                <div className="resource-copy">
+                  <h2
+                    className={`resource-name${isChinese ? ' is-zh' : ''}`}
+                    lang={isChinese ? 'zh-Hans' : undefined}
+                  >
+                    {resource.name}
+                  </h2>
+                  <p className="resource-description">{resource.description}</p>
+                </div>
+              </a>
+            );
+          })}
         </div>
       </section>
     </main>

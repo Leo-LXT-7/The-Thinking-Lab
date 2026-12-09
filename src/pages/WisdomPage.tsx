@@ -76,7 +76,7 @@ export default function WisdomPage() {
         <p className="eyebrow">The Wisdom Library</p>
         <h1 className="display-lg">Words of Wisdom</h1>
         <p className="wisdom-subtitle">Great minds. Timeless words.</p>
-        <p className="wisdom-cn">伟大思想，凝结于只言片语。</p>
+        <p className="wisdom-cn" lang="zh-Hans">伟大思想，凝结于只言片语。</p>
       </header>
 
       <div className="wrap wisdom-people-wrap">
@@ -155,7 +155,7 @@ export default function WisdomPage() {
               >
                 {copiedId === quote.id ? 'Copied' : 'Copy'}
               </button>
-              <p className="wisdom-quote-zh">{quote.quoteZh}</p>
+              <p className="wisdom-quote-zh" lang="zh-Hans">{quote.quoteZh}</p>
             </article>
           ))}
         </div>

@@ -54,11 +54,16 @@ export default function FeedbackButton() {
   const messageRef = useRef<HTMLTextAreaElement>(null);
   const widgetRef = useRef<HTMLDivElement>(null);
   const widgetId = useRef<string | null>(null);
+  const fabRef = useRef<HTMLButtonElement>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
 
   const close = useCallback(() => {
     setOpen(false);
     setStatus('idle');
     setError('');
+    // Hand focus back to the button that opened the dialog, otherwise it is
+    // left on <body> and the next Tab restarts from the top of the page.
+    window.requestAnimationFrame(() => fabRef.current?.focus());
   }, []);
 
   useEffect(() => {
@@ -66,9 +71,34 @@ export default function FeedbackButton() {
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     const frame = window.requestAnimationFrame(() => messageRef.current?.focus());
+
+    const FOCUSABLE =
+      'a[href], button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), iframe, [tabindex]:not([tabindex="-1"])';
+
+    // aria-modal alone does not stop Tab from reaching the page behind the
+    // overlay, so keep the keyboard inside the dialog while it is open.
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') close();
+      if (event.key === 'Escape') {
+        close();
+        return;
+      }
+      if (event.key !== 'Tab' || !dialogRef.current) return;
+      const focusables = Array.from(
+        dialogRef.current.querySelectorAll<HTMLElement>(FOCUSABLE),
+      ).filter((element) => element.offsetParent !== null);
+      if (!focusables.length) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      const active = document.activeElement;
+      if (event.shiftKey && (active === first || !dialogRef.current.contains(active))) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && (active === last || !dialogRef.current.contains(active))) {
+        event.preventDefault();
+        first.focus();
+      }
     };
+
     window.addEventListener('keydown', onKey);
     return () => {
       document.body.style.overflow = previousOverflow;
@@ -179,6 +209,7 @@ export default function FeedbackButton() {
       <button
         type="button"
         className="feedback-fab"
+        ref={fabRef}
         onClick={() => setOpen(true)}
         aria-haspopup="dialog"
       >
@@ -195,6 +226,7 @@ export default function FeedbackButton() {
         >
           <div
             className="feedback-card"
+            ref={dialogRef}
             role="dialog"
             aria-modal="true"
             aria-labelledby="feedback-title"

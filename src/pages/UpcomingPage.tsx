@@ -31,7 +31,7 @@ export default function UpcomingPage() {
           <p className="eyebrow">In planning</p>
           <h1 className="display-lg">{person.name}</h1>
           <p className="upcoming-art">{person.art}</p>
-          <p className="upcoming-zh">{person.artZh}</p>
+          <p className="upcoming-zh" lang="zh-Hans">{person.artZh}</p>
           <p className="upcoming-tagline">{person.tagline}</p>
         </header>
 

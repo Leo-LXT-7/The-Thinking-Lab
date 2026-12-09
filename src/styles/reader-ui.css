@@ -1,5 +1,50 @@
 /* Reader chrome additions layered on top of the original scoped book styles. */
 
+/* Current chapter in the drawer. book.css is generated, so the state rules
+   live here: the part link keeps aria-current, the chapter link marks the
+   exact position inside it. */
+.reader-scope .np-ch a.on {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* A heading focused after a contents jump needs a visible landing point. */
+.reader-scope [tabindex='-1']:focus {
+  outline: 2px solid var(--red-soft);
+  outline-offset: 8px;
+}
+
+@media (max-width: 640px) {
+  /* The floating arrow sat on top of the last words of a line. Shrink it,
+     tuck it into the corner, and soften it so text stays readable. */
+  .reader-scope .fab {
+    width: 34px;
+    height: 34px;
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .reader-scope .fab.show {
+    opacity: 0.72;
+  }
+
+  /* Scrolling on a phone: get out of the text, come back when it stops. */
+  .reader-scope .fab.show.is-scrolling {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .reader-scope .fab.show:hover,
+  .reader-scope .fab.show:focus-visible {
+    opacity: 1;
+  }
+
+  /* Keep the closing paragraph clear of the button. */
+  .reader-scope .col {
+    padding-bottom: 88px;
+  }
+}
+
 /* The generated book sheet ships --ink-3 at 3.4:1 on paper and 8A8071 at
    night. Raise it here rather than editing the generated file. */
 .reader-scope {

@@ -38,12 +38,17 @@ export default function ReaderPage() {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [progressPercent, setProgressPercent] = useState(0);
   const [activePart, setActivePart] = useState(book?.parts[0]?.id ?? '');
+  const [activeChapter, setActiveChapter] = useState('');
   const [showTop, setShowTop] = useState(false);
+  const [scrolling, setScrolling] = useState(false);
 
   const sideRef = useRef<HTMLElement>(null);
+  const menuBtnRef = useRef<HTMLButtonElement>(null);
+  const scrollIdleRef = useRef<number | undefined>(undefined);
   const canSaveRef = useRef(false);
   const lastSavedRef = useRef(0);
   const activePartRef = useRef(activePart);
+  const activeChapterRef = useRef('');
   const restoreTimeoutRef = useRef<number | undefined>(undefined);
 
   const bookHtml = useMemo(() => (book ? getReaderHtml(book) : ''), [book]);
@@ -118,6 +123,13 @@ export default function ReaderPage() {
     setProgressPercent(percent);
     setShowTop(window.scrollY > 600);
 
+    // On narrow screens the floating arrow fades out while the page is
+    // moving and comes back once the reader stops, so it never sits on a line
+    // of text mid-scroll.
+    setScrolling(true);
+    window.clearTimeout(scrollIdleRef.current);
+    scrollIdleRef.current = window.setTimeout(() => setScrolling(false), 420);
+
     let current = book.parts[0]?.id ?? '';
     for (const part of book.parts) {
       const element = document.getElementById(part.id);
@@ -131,6 +143,23 @@ export default function ReaderPage() {
     if (current !== activePartRef.current) {
       activePartRef.current = current;
       setActivePart(current);
+    }
+
+    // Track the chapter as well so the drawer can mark the exact position, not
+    // just the enclosing part.
+    let chapter = '';
+    for (const part of book.parts) {
+      for (const item of part.chapters) {
+        const element = document.getElementById(item.id);
+        if (element && element.getBoundingClientRect().top <= 140) {
+          chapter = item.id;
+        }
+      }
+    }
+
+    if (chapter !== activeChapterRef.current) {
+      activeChapterRef.current = chapter;
+      setActiveChapter(chapter);
     }
 
     if (canSaveRef.current) {
@@ -213,13 +242,35 @@ export default function ReaderPage() {
     }
   }, [activePart]);
 
+  // Closing the drawer must not drop focus on <body>: that throws the reader
+  // back to the top of the document on the next Tab. Return it to the button
+  // that opened the drawer instead, without moving the scroll position.
+  const closeDrawer = useCallback((returnFocus = true) => {
+    setDrawerOpen(false);
+    if (returnFocus) {
+      window.requestAnimationFrame(() => {
+        menuBtnRef.current?.focus({ preventScroll: true });
+      });
+    }
+  }, []);
+
+  // Jumping to a chapter moves the reading position; a keyboard user should
+  // land on the heading they asked for rather than stay on the old link.
+  const focusSection = useCallback((id: string) => {
+    const element = document.getElementById(id);
+    if (!element) return;
+    if (!element.hasAttribute('tabindex')) element.setAttribute('tabindex', '-1');
+    element.focus({ preventScroll: true });
+  }, []);
+
   useEffect(() => {
+    if (!drawerOpen) return;
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setDrawerOpen(false);
+      if (event.key === 'Escape') closeDrawer(true);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, []);
+  }, [drawerOpen, closeDrawer]);
 
   useEffect(() => {
     if (!drawerOpen) return;
@@ -229,6 +280,12 @@ export default function ReaderPage() {
       document.body.style.overflow = previous;
     };
   }, [drawerOpen]);
+
+  useEffect(() => {
+    return () => {
+      window.clearTimeout(scrollIdleRef.current);
+    };
+  }, []);
 
   if (!book) return <Navigate to="/library" replace />;
 
@@ -257,6 +314,7 @@ export default function ReaderPage() {
           <button
             className="tbtn"
             id="menuBtn"
+            ref={menuBtnRef}
             type="button"
             onClick={() => setDrawerOpen((open) => !open)}
             aria-expanded={drawerOpen}
@@ -291,7 +349,10 @@ export default function ReaderPage() {
             <a
               className={`np${activePart === part.id ? ' on' : ''}`}
               href={`#${part.id}`}
-              onClick={() => setDrawerOpen(false)}
+              onClick={() => {
+                closeDrawer(false);
+                window.requestAnimationFrame(() => focusSection(part.id));
+              }}
               aria-current={activePart === part.id ? 'location' : undefined}
             >
               {part.image && (
@@ -316,7 +377,12 @@ export default function ReaderPage() {
                   <a
                     key={chapter.id}
                     href={`#${chapter.id}`}
-                    onClick={() => setDrawerOpen(false)}
+                    className={activeChapter === chapter.id ? 'on' : undefined}
+                    aria-current={activeChapter === chapter.id ? 'location' : undefined}
+                    onClick={() => {
+                      closeDrawer(false);
+                      window.requestAnimationFrame(() => focusSection(chapter.id));
+                    }}
                   >
                     {chapter.title}
                   </a>
@@ -329,7 +395,7 @@ export default function ReaderPage() {
 
       <div
         className="scrim"
-        onClick={() => setDrawerOpen(false)}
+        onClick={() => closeDrawer(true)}
         aria-hidden="true"
       />
 
@@ -338,7 +404,7 @@ export default function ReaderPage() {
       </main>
 
       <button
-        className={`fab${showTop ? ' show' : ''}`}
+        className={`fab${showTop ? ' show' : ''}${scrolling ? ' is-scrolling' : ''}`}
         id="fab"
         type="button"
         onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}

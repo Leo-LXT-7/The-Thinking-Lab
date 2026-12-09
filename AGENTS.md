@@ -207,6 +207,12 @@ chrome.
   in night mode.
 - Visible `:focus-visible` on every interactive element; keyboard reachable in
   logical order; skip link; labelled controls; Escape closes the reader drawer.
+- Closing the reader drawer or the feedback dialog returns focus to the control
+  that opened it — focus must never fall to `<body>`. Jumping through the table
+  of contents moves focus to the destination heading.
+- Every Chinese fragment carries `lang="zh-Hans"`; the page default is `en`.
+- At ≤640px the reader's back-to-top button fades out while scrolling and must
+  not sit on a line of text.
 - Respect `prefers-reduced-motion`.
 - Horizontal overflow must be zero at 1440, 1000, 768, 640, 390, and 320 px.
 - The floating Feedback button must never cover content: static and centered
